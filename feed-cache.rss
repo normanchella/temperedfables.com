@@ -1,90 +1,752 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<?xml-stylesheet href="https://rss.buzzsprout.com/styles.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:psc="http://podlove.org/simple-chapters" xmlns:atom="http://www.w3.org/2005/Atom">
+<script xmlns="http://www.w3.org/1999/xhtml" src="https://www.buzzsprout.com/vendor/xslt-polyfill/xslt-polyfill-1.0.33.min.js" charset="utf-8"></script>
 <channel>
+  <atom:link href="https://rss.buzzsprout.com/1374007.rss" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" xmlns="http://www.w3.org/2005/Atom" />
   <title>Tempered Fables</title>
-  <link>https://temperedfables.com/</link>
+
+  <lastBuildDate>Sat, 07 Nov 2026 22:28:31 -0500</lastBuildDate>
+  <link>https://thatsthenorm.com/tag/fables/</link>
   <language>en-us</language>
-  <copyright>© Tempered Fables</copyright>
+  <copyright>© 2026 Tempered Fables</copyright>
+  <podcast:locked>yes</podcast:locked>
+    <podcast:guid>ab5ef93d-502d-54e9-bef6-8ac8f4723584</podcast:guid>
   <itunes:author>Norman Chella</itunes:author>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
   <description><![CDATA[The Tempered Fables is a collection of fictional short stories. Their purpose is to leave you with a lesson to remember. The genres range from fantasy to comedy, horror, and romance. This podcast was created by Norman Chella, under the pen name N.T. Cloever. For more info, visit: https://temperedfables.com/]]></description>
+  <generator>Buzzsprout (https://www.buzzsprout.com)</generator>
+  <itunes:owner>
+    <itunes:name>Norman Chella</itunes:name>
+  </itunes:owner>
   <image>
      <url>https://storage.buzzsprout.com/utwk8mujk5nvpfn2gptje78hp3te?.jpg</url>
      <title>Tempered Fables</title>
-     <link>https://temperedfables.com/</link>
+     <link>https://thatsthenorm.com/tag/fables/</link>
   </image>
   <itunes:image href="https://storage.buzzsprout.com/utwk8mujk5nvpfn2gptje78hp3te?.jpg" />
-
+  <itunes:category text="Fiction" />
+  <itunes:category text="Arts" />
+  <itunes:category text="Fiction">
+    <itunes:category text="Comedy Fiction" />
+  </itunes:category>
   <item>
     <itunes:title>EP 36: Dancing in the Dark</itunes:title>
     <title>EP 36: Dancing in the Dark</title>
-    <itunes:summary><![CDATA[A soldier and his wife are on a video call before the inevitable. Genres: Family, Loss.]]></itunes:summary>
-    <content:encoded><![CDATA[<div><b>In this episode...</b> A soldier and his wife are on a video call before the inevitable.</div><div><b>The genres are...</b> Family. Loss.</div><div><b>Warnings...</b> there are no warnings this time, but a tip: watch out for the time.</div>]]></content:encoded>
+    <itunes:summary><![CDATA[In this episode...  A soldier and his wife are on a video call before the inevitable.The genres are... Family. Loss.Warnings...there are no warnings this time, but a tip: Watch out for the time. Music Credits Long Stroll by Kevin MacLeodLink: https://incompetech.filmmusic.io/song/3997-long-strollLicense: http://creativecommons.org/licenses/by/4.0/ Rate us on Podchaser! ]]></itunes:summary>
+    <description><![CDATA[<div><b>In this episode...</b>  A soldier and his wife are on a video call before the inevitable.</div><div><b>The genres are...</b> Family. Loss.</div><div><b>Warnings...</b>there are no warnings this time, but a tip: Watch out for the time.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Long Stroll by Kevin MacLeod</div><div>Link: <a href='https://incompetech.filmmusic.io/song/3997-long-stroll' target='_blank' rel='noreferrer'>https://incompetech.filmmusic.io/song/3997-long-stroll</a></div><div>License: <a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a></div><div><br/></div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this episode...</b>  A soldier and his wife are on a video call before the inevitable.</div><div><b>The genres are...</b> Family. Loss.</div><div><b>Warnings...</b>there are no warnings this time, but a tip: Watch out for the time.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Long Stroll by Kevin MacLeod</div><div>Link: <a href='https://incompetech.filmmusic.io/song/3997-long-stroll' target='_blank' rel='noreferrer'>https://incompetech.filmmusic.io/song/3997-long-stroll</a></div><div>License: <a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a></div><div><br/></div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><br/></div>]]></content:encoded>
     <enclosure url="https://www.buzzsprout.com/1374007/episodes/5596171-ep-36-dancing-in-the-dark.mp3" length="8114089" type="audio/mpeg" />
     <itunes:image href="https://storage.buzzsprout.com/ky90b75fiv6j89qfv591gvcrbjx7?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
     <guid isPermaLink="false">0f2d64e7-3710-4dea-a80b-48fcf436f5c8</guid>
     <pubDate>Mon, 16 Mar 2020 06:00:00 +0800</pubDate>
     <itunes:duration>671</itunes:duration>
-    <itunes:keywords>family,loss</itunes:keywords>
+    <itunes:keywords></itunes:keywords>
     <itunes:season>4</itunes:season>
     <itunes:episode>42</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
   </item>
-
   <item>
     <itunes:title>EP 35: My Favourite Song</itunes:title>
     <title>EP 35: My Favourite Song</title>
-    <itunes:summary><![CDATA[She was modelling for her friend's next art piece. He gets distracted. Genre: Romance.]]></itunes:summary>
-    <content:encoded><![CDATA[<div><b>In this episode...</b> She was modelling for her friend's next art piece. He gets distracted.</div><div><b>Genres include:</b> Romance.</div><div>No warnings this time! Maaaaybe it'll get slightly heated, shall we say.</div>]]></content:encoded>
+    <itunes:summary><![CDATA[In this episode…She was modelling for her friend's next art piece. He gets distracted…Genres include: Romance.No warnings this time! Maaaaybe it'll get slightly…heated, shall we say. Music Credits Music from https://filmmusic.io "Pepper's Theme - Full Mix" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) ]]></itunes:summary>
+    <description><![CDATA[<div><b>In this episode…</b>She was modelling for her friend&apos;s next art piece. He gets distracted…</div><div><b>Genres include:</b> Romance.</div><div>No warnings this time! Maaaaybe it&apos;ll get slightly…heated, shall we say.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Pepper&apos;s Theme - Full Mix&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this episode…</b>She was modelling for her friend&apos;s next art piece. He gets distracted…</div><div><b>Genres include:</b> Romance.</div><div>No warnings this time! Maaaaybe it&apos;ll get slightly…heated, shall we say.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Pepper&apos;s Theme - Full Mix&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
     <enclosure url="https://www.buzzsprout.com/1374007/episodes/5596174-ep-35-my-favourite-song.mp3" length="11366045" type="audio/mpeg" />
     <itunes:image href="https://storage.buzzsprout.com/p21ilo8h38yovrpqipexsf4zkv59?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
     <guid isPermaLink="false">86f788b5-3e13-47de-93d3-ec1c0194f929</guid>
     <pubDate>Mon, 02 Mar 2020 07:34:00 +0800</pubDate>
     <itunes:duration>942</itunes:duration>
     <itunes:keywords>fiction,romance</itunes:keywords>
-    <itunes:season>3</itunes:season>
+    <itunes:season>1</itunes:season>
     <itunes:episode>41</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
   </item>
-
   <item>
     <itunes:title>EP 34: Painters Of Our Lives</itunes:title>
     <title>EP 34: Painters Of Our Lives</title>
-    <itunes:summary><![CDATA[A bartender observes his painter friend as he finds his muse and tries to paint her. Genres: Life, Romance, Art.]]></itunes:summary>
-    <content:encoded><![CDATA[<div><b>In this episode...</b> A bartender observes his painter friend, as he finds his muse and tries to paint her.</div><div><b>Genres include:</b> Life, Romance, Art.</div>]]></content:encoded>
+    <itunes:summary><![CDATA[In this episode...A bartender observes his painter friend, as he finds his muse and tries to paint her. Genres include...Life, Romance, Art. Rate us on Podchaser!Discuss this episode on Kyrie! Music Credits Music from https://filmmusic.io"Simple Duet" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/)Music from https://filmmusic.io"Bossa Antigua" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by...]]></itunes:summary>
+    <description><![CDATA[<div><b>In this episode...</b>A bartender observes his painter friend, as he finds his muse and tries to paint her. <b>Genres include...</b>Life, Romance, Art. </div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><a href='https://kyrie.fm/p/temperedfables' target='_blank' rel='noreferrer'><b>Discuss this episode on Kyrie!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Bossa Antigua&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Heartbreaking&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerise&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this episode...</b>A bartender observes his painter friend, as he finds his muse and tries to paint her. <b>Genres include...</b>Life, Romance, Art. </div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><a href='https://kyrie.fm/p/temperedfables' target='_blank' rel='noreferrer'><b>Discuss this episode on Kyrie!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Bossa Antigua&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Heartbreaking&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerise&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div><br/></div>]]></content:encoded>
     <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610913-ep-34-painters-of-our-lives.mp3" length="20458945" type="audio/mpeg" />
-    <guid isPermaLink="false">a3d34000-0000-4000-8000-000000005610913</guid>
-    <pubDate>Mon, 17 Feb 2020 06:00:00 +0800</pubDate>
+    <itunes:image href="https://storage.buzzsprout.com/k468mrki5a0gzuhpi97ty4d77vwg?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">e6287870-9892-47bd-b0bc-399eee896364</guid>
+    <pubDate>Mon, 17 Feb 2020 07:00:00 +0800</pubDate>
     <itunes:duration>1701</itunes:duration>
-    <itunes:keywords>life,romance,art</itunes:keywords>
-    <itunes:season>3</itunes:season>
+    <itunes:keywords></itunes:keywords>
     <itunes:episode>40</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
   </item>
-
   <item>
     <itunes:title>EP 33: The Architect Of Life</itunes:title>
     <title>EP 33: The Architect Of Life</title>
-    <itunes:summary><![CDATA[The Architect of Life takes you on a tour throughout the Afterlife. Genres: Life, Fiction.]]></itunes:summary>
-    <content:encoded><![CDATA[<div><b>In this story...</b> The Architect of Life takes you on a tour throughout the Afterlife.</div><div><b>Genres:</b> Life, Fiction.</div><div>There are no warnings this time.</div>]]></content:encoded>
+    <itunes:summary><![CDATA[In this story...The Architect of Life takes you on a tour throughout the Afterlife. Genres: Life, Fiction There are no warnings this time.  Rate us on Podchaser!Discuss this episode on Kyrie!Support this podcast Music from https://filmmusic.io“Path of the Goblin King” by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/)Music from https://filmmusic.io“Industrious Ferret” by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativec...]]></itunes:summary>
+    <description><![CDATA[<div><b>In this story...</b>The Architect of Life takes you on a tour throughout the Afterlife. </div><div><b>Genres:</b> Life, Fiction </div><div>There are no warnings this time. </div><div><br/></div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><a href='https://kyrie.fm/p/temperedfables' target='_blank' rel='noreferrer'><b>Discuss this episode on Kyrie!</b></a></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Path of the Goblin King” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Industrious Ferret” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Moonlight Hall” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this story...</b>The Architect of Life takes you on a tour throughout the Afterlife. </div><div><b>Genres:</b> Life, Fiction </div><div>There are no warnings this time. </div><div><br/></div><div><a href='https://www.podchaser.com/podcasts/tempered-fables-693751' target='_blank' rel='noreferrer'><b>Rate us on Podchaser!</b></a></div><div><a href='https://kyrie.fm/p/temperedfables' target='_blank' rel='noreferrer'><b>Discuss this episode on Kyrie!</b></a></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Path of the Goblin King” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Industrious Ferret” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>“Moonlight Hall” by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
     <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610916-ep-33-the-architect-of-life.mp3" length="13717472" type="audio/mpeg" />
-    <guid isPermaLink="false">a3d34000-0000-4000-8000-000000005610916</guid>
-    <pubDate>Sun, 02 Feb 2020 06:00:00 +0800</pubDate>
+    <itunes:image href="https://storage.buzzsprout.com/iavs8y3drjyw4htbeljxbx7o76kt?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">3111c6db-fa62-4683-b634-808cfa9e9164</guid>
+    <pubDate>Sun, 02 Feb 2020 07:00:00 +0800</pubDate>
     <itunes:duration>1140</itunes:duration>
-    <itunes:keywords>life,fiction</itunes:keywords>
-    <itunes:season>3</itunes:season>
+    <itunes:keywords></itunes:keywords>
     <itunes:episode>39</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
   </item>
-
   <item>
-    <itunes:title>Reviewing 2019: Favourite Stories, Lore, And The Break (Cloever's Journal)</itunes:title>
-    <title>Reviewing 2019: Favourite Stories, Lore, And The Break (Cloever's Journal)</title>
-    <itunes:summary><![CDATA[A look back at Season 2 and 3, favourite stories, the lore, and the big break in between — plus updates for next season.]]></itunes:summary>
-    <content:encoded><![CDATA[<div>In this Cloever's Journal, I review 2019 — taking a look at Season 2 and 3, my favourite stories, and the big break in between. Plus, updates for next season.</div><div>PSA: Tempered Fables will be taking a month break to write the next batch of stories.</div>]]></content:encoded>
+    <itunes:title>Reviewing 2019: Favourite Stories, Lore, And The Break (Cloever&#39;s Journal)</itunes:title>
+    <title>Reviewing 2019: Favourite Stories, Lore, And The Break (Cloever&#39;s Journal)</title>
+    <itunes:summary><![CDATA[In this Cloever's Journal, I review 2019, taking a look at Season 2 and 3, my favourite stories, and the big break in between. Plus, updates for next season!PSA: Tempered Fables will be taking a month break to write the next batch of stories. The next story will come out on February 3rd! Support this podcast]]></itunes:summary>
+    <description><![CDATA[In this Cloever&apos;s Journal, I review 2019, taking a look at Season 2 and 3, my favourite stories, and the big break in between. Plus, updates for next season!PSA: Tempered Fables will be taking a month break to write the next batch of stories. The next story will come out on February 3rd! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[In this Cloever&apos;s Journal, I review 2019, taking a look at Season 2 and 3, my favourite stories, and the big break in between. Plus, updates for next season!PSA: Tempered Fables will be taking a month break to write the next batch of stories. The next story will come out on February 3rd! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
     <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610919-reviewing-2019-favourite-stories-lore-and-the-break-cloever-s-journal.mp3" length="9317081" type="audio/mpeg" />
-    <guid isPermaLink="false">a3d34000-0000-4000-8000-000000005610919</guid>
-    <pubDate>Fri, 27 Dec 2019 06:00:00 +0800</pubDate>
+    <itunes:image href="https://storage.buzzsprout.com/dxis9lyqw104kcwgf07jjz751bxe?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">780d25de-a04b-47e2-a9ea-8497bfb9a7ed</guid>
+    <pubDate>Fri, 27 Dec 2019 07:00:00 +0800</pubDate>
     <itunes:duration>773</itunes:duration>
-    <itunes:keywords>cloever's journal</itunes:keywords>
-    <itunes:season>3</itunes:season>
+    <itunes:keywords></itunes:keywords>
     <itunes:episode>38</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
   </item>
-
+  <item>
+    <itunes:title>EP 32: The Gift For Tommy Turner</itunes:title>
+    <title>EP 32: The Gift For Tommy Turner</title>
+    <itunes:summary><![CDATA[Summary: On Christmas Eve, Little Tommy Toner ventures into the chimneys for a surprise. Genres: Fantasy, a little imagination. Magical. Holidays. Family. Warnings: Nothing much...I think...maybe just some feelings.  Music Credits Music from https://filmmusic.io"Scheming Weasel (faster version)" by Kevin MacLeod @ https://incompetech.comLicense: CC BY (http://creativecommons.org/licenses/by/4.0) Support this podcast]]></itunes:summary>
+    <description><![CDATA[<div><b>Summary:</b> On Christmas Eve, Little Tommy Toner ventures into the chimneys for a surprise. </div><div><b>Genres:</b> Fantasy, a little imagination. Magical. Holidays. Family. </div><div><b>Warnings:</b> Nothing much...I think...maybe just some feelings. </div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from https://filmmusic.io</div><div>&quot;Scheming Weasel (faster version)&quot; by Kevin MacLeod @ https://incompetech.com</div><div>License: CC BY (http://creativecommons.org/licenses/by/4.0)</div><div><br/></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'><b>Support this podcast</b></a></div>]]></description>
+    <content:encoded><![CDATA[<div><b>Summary:</b> On Christmas Eve, Little Tommy Toner ventures into the chimneys for a surprise. </div><div><b>Genres:</b> Fantasy, a little imagination. Magical. Holidays. Family. </div><div><b>Warnings:</b> Nothing much...I think...maybe just some feelings. </div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from https://filmmusic.io</div><div>&quot;Scheming Weasel (faster version)&quot; by Kevin MacLeod @ https://incompetech.com</div><div>License: CC BY (http://creativecommons.org/licenses/by/4.0)</div><div><br/></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'><b>Support this podcast</b></a></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610922-ep-32-the-gift-for-tommy-turner.mp3" length="8280980" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/0fxjivydxpudpri6a9yf44xoftrc?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">2828a286-4904-499f-8d15-ecc1e306fe52</guid>
+    <pubDate>Sun, 22 Dec 2019 07:00:00 +0800</pubDate>
+    <itunes:duration>687</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 31: Journey To Gojarna Of The Northern Islands</itunes:title>
+    <title>EP 31: Journey To Gojarna Of The Northern Islands</title>
+    <itunes:summary><![CDATA[Take a journey through Gojarna, otherwise known in the world of Tempered Fables as Eternal Winter.Genres: Fantasy! Songs Credits Music from https://filmmusic.io "Drums of the Deep" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Stompdance" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/)Music from https://filmmusic.io "Rite of Passage" by Kevin MacLe...]]></itunes:summary>
+    <description><![CDATA[<div>Take a journey through <i>Gojarna</i>, otherwise known in the world of Tempered Fables as Eternal Winter.</div><div><b>Genres:</b> Fantasy!</div><div><br/></div><div><b>Songs Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Drums of the Deep&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Stompdance&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Rite of Passage&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ghost Story&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div> <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div>]]></description>
+    <content:encoded><![CDATA[<div>Take a journey through <i>Gojarna</i>, otherwise known in the world of Tempered Fables as Eternal Winter.</div><div><b>Genres:</b> Fantasy!</div><div><br/></div><div><b>Songs Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Drums of the Deep&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Stompdance&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Rite of Passage&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ghost Story&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div> <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610925-ep-31-journey-to-gojarna-of-the-northern-islands.mp3" length="20187209" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/zo25hzlmxt30bnqlda5z6thll3eq?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">aff5d78a-2a2f-4a3d-b359-7e916b1f1681</guid>
+    <pubDate>Wed, 18 Dec 2019 07:00:00 +0800</pubDate>
+    <itunes:duration>1679</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 30: Son Of The Smoking Father</itunes:title>
+    <title>EP 30: Son Of The Smoking Father</title>
+    <itunes:summary><![CDATA[In this episode... The son of a nomadic tribe tracks down the last of his family.The genres are... family, life, spirituality.Warnings... some level of Spanish involved. Music Credits Music from https://filmmusic.io"At Rest" by Kevin MacLeod https://incompetech.comLicense: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"Pepper's Theme, Full Mix" by Kevin MacLeod https://incompetech.comLicense: CC BY (http://creativecommons.org/licenses/by/4.0/) Support this...]]></itunes:summary>
+    <description><![CDATA[<div><b>In this episode...</b> The son of a nomadic tribe tracks down the last of his family.</div><div><b>The genres are...</b> family, life, spirituality.</div><div><b>Warnings...</b> some level of Spanish involved.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;At Rest&quot; by Kevin MacLeod <a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a></div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Pepper&apos;s Theme, Full Mix&quot; by Kevin MacLeod <a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a></div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this episode...</b> The son of a nomadic tribe tracks down the last of his family.</div><div><b>The genres are...</b> family, life, spirituality.</div><div><b>Warnings...</b> some level of Spanish involved.</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;At Rest&quot; by Kevin MacLeod <a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a></div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Pepper&apos;s Theme, Full Mix&quot; by Kevin MacLeod <a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a></div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div><a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a></div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610928-ep-30-son-of-the-smoking-father.mp3" length="14855687" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/xb4d4sm6xem12wewvlkr1vjkt6bz?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">4abe8d44-3f31-4336-b765-b85138085393</guid>
+    <pubDate>Sat, 23 Nov 2019 07:00:00 +0800</pubDate>
+    <itunes:duration>1234</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 29: The Chance Is Us</itunes:title>
+    <title>EP 29: The Chance Is Us</title>
+    <itunes:summary><![CDATA[Summary: A boy finds a gold coin that teaches him about chance and opportunityGenres include...fiction, and lifeWarnings include...monologues, and that’s pretty much it! Music Credits Music from https://filmmusic.io"Frozen Star" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"Long Note Three" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from ht...]]></itunes:summary>
+    <description><![CDATA[<div><b>Summary:</b> A boy finds a gold coin that teaches him about chance and opportunity</div><div><b>Genres include</b>...fiction, and life</div><div>Warnings include<b>...monologues, and that’s pretty much it!</b></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Frozen Star&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Long Note Three&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Sovereign&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;At Rest&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>Summary:</b> A boy finds a gold coin that teaches him about chance and opportunity</div><div><b>Genres include</b>...fiction, and life</div><div>Warnings include<b>...monologues, and that’s pretty much it!</b></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Frozen Star&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Long Note Three&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Sovereign&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;At Rest&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610931-ep-29-the-chance-is-us.mp3" length="31356071" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/5vv2omi24sihuzhd879i8oatolnw?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">a542d1ee-26b9-48c5-b515-62de94f39179</guid>
+    <pubDate>Mon, 11 Nov 2019 07:00:00 +0800</pubDate>
+    <itunes:duration>2610</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 28: Saheo, Sage Of Instrument</itunes:title>
+    <title>EP 28: Saheo, Sage Of Instrument</title>
+    <itunes:summary><![CDATA[In this episode...A dwarf gains the power to learn the makings of any device.The genres include: Fantasy, Magic, DwarvesWarnings: Really bad/funny dwarven accents I guess? Ah well, had fun doing them haha. Also, Sages! Look out for them haha. If you had been listening to my stories, you might recognise somebody...Featuring the voice of Jeff Kassim from Renegade Radio! Music Credits Music from  https://filmmusic.io (https://filmmusic.io) "The North" by Kevin MacLeod ( https://incompetech.com (...]]></itunes:summary>
+    <description><![CDATA[In this episode...A dwarf gains the power to learn the makings of any device.The genres include: Fantasy, Magic, DwarvesWarnings: Really bad/funny dwarven accents I guess? Ah well, had fun doing them haha. Also, Sages! Look out for them haha. If you had been listening to my stories, you might recognise somebody...Featuring the voice of Jeff Kassim from Renegade Radio! Music Credits Music from  https://filmmusic.io (https://filmmusic.io) &quot;The North&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Crossing the Chasm&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Sneaky Snitch&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Forest and the Trees&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) )  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[In this episode...A dwarf gains the power to learn the makings of any device.The genres include: Fantasy, Magic, DwarvesWarnings: Really bad/funny dwarven accents I guess? Ah well, had fun doing them haha. Also, Sages! Look out for them haha. If you had been listening to my stories, you might recognise somebody...Featuring the voice of Jeff Kassim from Renegade Radio! Music Credits Music from  https://filmmusic.io (https://filmmusic.io) &quot;The North&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Crossing the Chasm&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Sneaky Snitch&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) ) Music from  https://filmmusic.io (https://filmmusic.io) &quot;Forest and the Trees&quot; by Kevin MacLeod ( https://incompetech.com (https://incompetech.com) )License: CC BY ( http://creativecommons.org/licenses/by/4.0/ (http://creativecommons.org/licenses/by/4.0/) )  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610934-ep-28-saheo-sage-of-instrument.mp3" length="22681764" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/90ofee43ivi7g87jpfzp8opptpzx?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">bb2c679c-11a1-465a-8e39-b0c4d80e8da3</guid>
+    <pubDate>Sun, 27 Oct 2019 07:00:00 +0800</pubDate>
+    <itunes:duration>1887</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 27: Her Hand</itunes:title>
+    <title>EP 27: Her Hand</title>
+    <itunes:summary><![CDATA[A scientist tries to bring her wife's hand back to life.The genres are...strange, fiction, loss?Warnings: Weird. Crazy talk. Monologues. Music Credits: Music from https://filmmusic.io"Heartbreaking" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"Colorless Aura" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Subscribe below:CaptivateApple PodcastsGoogl...]]></itunes:summary>
+    <description><![CDATA[<div>A scientist tries to bring her wife&apos;s hand back to life.</div><div><b>The genres are</b>...strange, fiction, loss?</div><div><b>Warnings:</b> Weird. Crazy talk. Monologues.</div><div><br/></div><div><b>Music Credits:</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div><a href='https://thatsthenorm.com/saheo-sage-of-instrument/' target='_blank' rel='noreferrer'>&quot;Heartbreaking&quot; by Kevin MacLeod (</a><a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div><a href='https://thatsthenorm.com/saheo-sage-of-instrument/' target='_blank' rel='noreferrer'>&quot;Colorless Aura&quot; by Kevin MacLeod (</a><a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Subscribe below:</div><ul><li><a href='https://feeds.captivate.fm/tempered-fables/' target='_blank' rel='noreferrer'>Captivate</a></li><li><a href='https://itunes.apple.com/us/podcast/tempered-fables/id1400476035' target='_blank' rel='noreferrer'>Apple Podcasts</a></li><li><a href='https://www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz' target='_blank' rel='noreferrer'>Google Podcasts</a></li><li><a href='https://open.spotify.com/show/0r2yPKmF4zbvY4nB8lJp7V' target='_blank' rel='noreferrer'>Spotify</a></li><li><a href='https://www.breaker.audio/tempered-fables' target='_blank' rel='noreferrer'>Breaker</a></li><li><a href='https://castbox.fm/channel/id1322662' target='_blank' rel='noreferrer'>Castbox</a></li><li><a href='https://overcast.fm/itunes1400476035/tempered-fables' target='_blank' rel='noreferrer'>Overcast</a></li><li><a href='https://pca.st/bphP' target='_blank' rel='noreferrer'>Pocket Casts</a></li><li><a href='https://www.podbean.com/podcast-detail/tdzbf-7121b/Tempered-Fables-A-Short-Story-Fiction-Podcast' target='_blank' rel='noreferrer'>Podbean</a></li><li><a href='https://play.radiopublic.com/tempered-fables-6pLl32' target='_blank' rel='noreferrer'>RadioPublic</a></li><li><a href='https://www.stitcher.com/podcast/anchor-podcasts/tempered-fables' target='_blank' rel='noreferrer'>Stitcher</a></li></ul><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>A scientist tries to bring her wife&apos;s hand back to life.</div><div><b>The genres are</b>...strange, fiction, loss?</div><div><b>Warnings:</b> Weird. Crazy talk. Monologues.</div><div><br/></div><div><b>Music Credits:</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div><a href='https://thatsthenorm.com/saheo-sage-of-instrument/' target='_blank' rel='noreferrer'>&quot;Heartbreaking&quot; by Kevin MacLeod (</a><a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div><a href='https://thatsthenorm.com/saheo-sage-of-instrument/' target='_blank' rel='noreferrer'>&quot;Colorless Aura&quot; by Kevin MacLeod (</a><a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Subscribe below:</div><ul><li><a href='https://feeds.captivate.fm/tempered-fables/' target='_blank' rel='noreferrer'>Captivate</a></li><li><a href='https://itunes.apple.com/us/podcast/tempered-fables/id1400476035' target='_blank' rel='noreferrer'>Apple Podcasts</a></li><li><a href='https://www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz' target='_blank' rel='noreferrer'>Google Podcasts</a></li><li><a href='https://open.spotify.com/show/0r2yPKmF4zbvY4nB8lJp7V' target='_blank' rel='noreferrer'>Spotify</a></li><li><a href='https://www.breaker.audio/tempered-fables' target='_blank' rel='noreferrer'>Breaker</a></li><li><a href='https://castbox.fm/channel/id1322662' target='_blank' rel='noreferrer'>Castbox</a></li><li><a href='https://overcast.fm/itunes1400476035/tempered-fables' target='_blank' rel='noreferrer'>Overcast</a></li><li><a href='https://pca.st/bphP' target='_blank' rel='noreferrer'>Pocket Casts</a></li><li><a href='https://www.podbean.com/podcast-detail/tdzbf-7121b/Tempered-Fables-A-Short-Story-Fiction-Podcast' target='_blank' rel='noreferrer'>Podbean</a></li><li><a href='https://play.radiopublic.com/tempered-fables-6pLl32' target='_blank' rel='noreferrer'>RadioPublic</a></li><li><a href='https://www.stitcher.com/podcast/anchor-podcasts/tempered-fables' target='_blank' rel='noreferrer'>Stitcher</a></li></ul><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610937-ep-27-her-hand.mp3" length="9716009" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/c06ftgznos5zajg985hkknmu0upo?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">91e362e6-4170-4262-be59-7492b581037e</guid>
+    <pubDate>Mon, 14 Oct 2019 09:00:00 +0800</pubDate>
+    <itunes:duration>806</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 26: Akumu, The Nightmare</itunes:title>
+    <title>EP 26: Akumu, The Nightmare</title>
+    <itunes:summary><![CDATA[In this episode...A man and a child talk about nightmares.Genres include: Horror? Speculative horror?Try not to listen to this at night. :') Music Credits Music from https://filmmusic.io"Ghost Story" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/)Subscribe here! ]]></itunes:summary>
+    <description><![CDATA[<div><b>In this episode...</b>A man and a child talk about nightmares.</div><div><b>Genres include:</b> Horror? Speculative horror?</div><div>Try not to listen to this at night. :&apos;)</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Ghost Story&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div><b>In this episode...</b>A man and a child talk about nightmares.</div><div><b>Genres include:</b> Horror? Speculative horror?</div><div>Try not to listen to this at night. :&apos;)</div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Ghost Story&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610940-ep-26-akumu-the-nightmare.mp3" length="10326672" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/me7zlhh96ymr6n81zxhrl03ted0h?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">ff871e80-3827-28b9-b08c-70afbf238de8</guid>
+    <pubDate>Sun, 29 Sep 2019 22:00:00 +0800</pubDate>
+    <itunes:duration>857</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Cloever&#39;s Journal: Apology And Loss</itunes:title>
+    <title>Cloever&#39;s Journal: Apology And Loss</title>
+    <itunes:summary><![CDATA[I'm sorry. Let's get right back into the show.Next episode will be released on the 30th September!temperedfables.com Support this podcast]]></itunes:summary>
+    <description><![CDATA[I&apos;m sorry. Let&apos;s get right back into the show.Next episode will be released on the 30th September!temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[I&apos;m sorry. Let&apos;s get right back into the show.Next episode will be released on the 30th September!temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610943-cloever-s-journal-apology-and-loss.mp3" length="5239393" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/328ogydpaq06vwrzu15z2hs8bbrb?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">920d9a90-c053-91b8-1169-a7dd057572a7</guid>
+    <pubDate>Tue, 24 Sep 2019 22:42:00 +0800</pubDate>
+    <itunes:duration>433</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 25: The Goodwill Writer</itunes:title>
+    <title>EP 25: The Goodwill Writer</title>
+    <itunes:summary><![CDATA[A writer encounters a strange book that takes him on a journey throughout his life.ANNOUNCEMENT: I will be taking a break until the 22nd April! In the meantime check out the other episodes if you haven't already. I've got a few plans coming :) Subscribe here! Music Credits Music from https://filmmusic.io "Hard Boiled" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Opportunity Walks" by Kevin MacLeod (htt...]]></itunes:summary>
+    <description><![CDATA[<div>A writer encounters a strange book that takes him on a journey throughout his life.</div><div>ANNOUNCEMENT: I will be taking a break until the 22nd April! In the meantime check out the other episodes if you haven&apos;t already. I&apos;ve got a few plans coming :)</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Hard Boiled&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Opportunity Walks&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Luminous Rain&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Anguish&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Almost New&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Past the Edge&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div> &quot;Angel Share&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https:/</a></div>]]></description>
+    <content:encoded><![CDATA[<div>A writer encounters a strange book that takes him on a journey throughout his life.</div><div>ANNOUNCEMENT: I will be taking a break until the 22nd April! In the meantime check out the other episodes if you haven&apos;t already. I&apos;ve got a few plans coming :)</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Hard Boiled&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Opportunity Walks&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Luminous Rain&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Anguish&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Almost New&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Past the Edge&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div> &quot;Angel Share&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https:/</a></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610946-ep-25-the-goodwill-writer.mp3" length="50115966" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/3qwu4mac1lcn5s3svuqwv6dqmzds?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">f999a6aa-9a69-1f71-79f4-b63c7b550bc3</guid>
+    <pubDate>Mon, 25 Mar 2019 04:28:00 +0800</pubDate>
+    <itunes:duration>4173</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 24: A Southern Escape</itunes:title>
+    <title>EP 24: A Southern Escape</title>
+    <itunes:summary><![CDATA[A Southern man looks back on his life, living for revenge. Subscribe here! Music Credits Music from https://filmmusic.io "Plaint" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from [https://filmmusic.io "Colorless Aura" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Mesmerize" by Kevin MacLeod (https://incompetech.com) License: CC BY (http:/...]]></itunes:summary>
+    <description><![CDATA[<div>A Southern man looks back on his life, living for revenge.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Plaint&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Colorless Aura&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>A Southern man looks back on his life, living for revenge.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Plaint&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Colorless Aura&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610949-ep-24-a-southern-escape.mp3" length="10259897" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/lpfxpgd55a9gyeulyibqeuev0qzz?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">2ca90c0b-9ead-36a3-4bb1-e42779ee0fb3</guid>
+    <pubDate>Tue, 19 Mar 2019 04:03:00 +0800</pubDate>
+    <itunes:duration>852</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>SPECIAL EPISODE: In Memoriam</itunes:title>
+    <title>SPECIAL EPISODE: In Memoriam</title>
+    <itunes:summary><![CDATA[A scientist tries to save a homeless man who traded his memories away for cash.This story was submitted to and published in: Money Stories From Malaysians Volume 1, curated by Suraya Zainudin of RinggitOhRinggit.com! You can purchase the ebook as well as physical copy here! Subscribe here! Music Credits Music from https://filmmusic.io"Hard Boiled" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"Mesmerize" b...]]></itunes:summary>
+    <description><![CDATA[<div>A scientist tries to save a homeless man who traded his memories away for cash.</div><div>This story was submitted to and published in: <b>Money Stories From Malaysians Volume 1</b>, curated by Suraya Zainudin of <b>RinggitOhRinggit.com</b>!</div><div><br/></div><div><a href='https://ringgitohringgit.com/product-category/money-stories-from-malaysians/%20' target='_blank' rel='noreferrer'><b>You can purchase the ebook as well as physical copy here!</b></a></div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Hard Boiled&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>A scientist tries to save a homeless man who traded his memories away for cash.</div><div>This story was submitted to and published in: <b>Money Stories From Malaysians Volume 1</b>, curated by Suraya Zainudin of <b>RinggitOhRinggit.com</b>!</div><div><br/></div><div><a href='https://ringgitohringgit.com/product-category/money-stories-from-malaysians/%20' target='_blank' rel='noreferrer'><b>You can purchase the ebook as well as physical copy here!</b></a></div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Hard Boiled&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610952-special-episode-in-memoriam.mp3" length="21800280" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/ziesidn2u96ubsctfrik9lor4lj0?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">d8c52003-ca33-a698-10ce-3f3538603ed0</guid>
+    <pubDate>Wed, 13 Mar 2019 12:03:00 +0800</pubDate>
+    <itunes:duration>1813</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 23: Log And Crea</itunes:title>
+    <title>EP 23: Log And Crea</title>
+    <itunes:summary><![CDATA[The two main characters in our minds meet for a weekly checkup. Subscribe here! Music Credits Music from https://filmmusic.io "Mesmerize" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) ]]></itunes:summary>
+    <description><![CDATA[<div>The two main characters in our minds meet for a weekly checkup.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'>Subscribe here!</a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>The two main characters in our minds meet for a weekly checkup.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'>Subscribe here!</a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610955-ep-23-log-and-crea.mp3" length="7357474" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/6umqxc847hp4aj1do1a3srbdj5jx?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">1b552398-425b-d381-a73a-ecf819145119</guid>
+    <pubDate>Tue, 12 Mar 2019 02:15:00 +0800</pubDate>
+    <itunes:duration>610</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 22: Red Strings</itunes:title>
+    <title>EP 22: Red Strings</title>
+    <itunes:summary><![CDATA[They prayed in front of the shrine. A red string of fate connects them. Subscribe here! Music Credits Music from https://filmmusic.io "Ripples" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from [https://filmmusic.io "March of the Spoons" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Simple Duet" by Kevin MacLeod (https://incompetech.com) L...]]></itunes:summary>
+    <description><![CDATA[<div>They prayed in front of the shrine. A red string of fate connects them.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ripples&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;March of the Spoons&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>They prayed in front of the shrine. A red string of fate connects them.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ripples&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from [<a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;March of the Spoons&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Simple Duet&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610958-ep-22-red-strings.mp3" length="16087280" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/z1a8rq2copd1acy48um6lvhc9v2o?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">5683523c-8c7f-d577-99a3-2d68b8f395ec</guid>
+    <pubDate>Fri, 08 Mar 2019 11:31:00 +0800</pubDate>
+    <itunes:duration>1337</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 21: Arc The King</itunes:title>
+    <title>EP 21: Arc The King</title>
+    <itunes:summary><![CDATA[Two Gods were dancing in our night sky. The Father teaches the Child about responsibility and roles. Subscribe here! Music Credits Music from https://filmmusic.io "Mesmerize" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Ripples" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io "Shades of Spring" by Kevin MacLeod (htt...]]></itunes:summary>
+    <description><![CDATA[<div>Two Gods were dancing in our night sky. The Father teaches the Child about responsibility and roles.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ripples&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Shades of Spring&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Suonatore di Liuto&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Rite of Passage&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></description>
+    <content:encoded><![CDATA[<div>Two Gods were dancing in our night sky. The Father teaches the Child about responsibility and roles.</div><div><br/></div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Mesmerize&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Ripples&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Shades of Spring&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Suonatore di Liuto&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a> </div><div>&quot;Rite of Passage&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) </div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610961-ep-21-arc-the-king.mp3" length="11470505" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/bb9xoxnyg212vbt7g3lklqoy0tf9?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">42e42137-0644-fb03-032b-837abc05ca26</guid>
+    <pubDate>Tue, 05 Mar 2019 08:41:00 +0800</pubDate>
+    <itunes:duration>952</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 20: The Crossroads Bunny</itunes:title>
+    <title>EP 20: The Crossroads Bunny</title>
+    <itunes:summary><![CDATA[A man has a strange conversation with a bunny in a suit, in the middle of nowhere.Subscribe here! Music Credits Music from https://filmmusic.io"March of the Spoons" by Kevin MacLeod (https://incompetech.com) License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"Moonlight Hall" by Kevin MacLeod (https://incompetech.com)License: CC BY (http://creativecommons.org/licenses/by/4.0/) Music from https://filmmusic.io"The Forest and the Trees" by Kevin MacLeod (h...]]></itunes:summary>
+    <description><![CDATA[<div>A man has a strange conversation with a bunny in a suit, in the middle of nowhere.</div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;March of the Spoons&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Moonlight Hall&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;The Forest and the Trees&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div>]]></description>
+    <content:encoded><![CDATA[<div>A man has a strange conversation with a bunny in a suit, in the middle of nowhere.</div><div><a href='https://link.chtbl.com/tempered' target='_blank' rel='noreferrer'><b>Subscribe here!</b></a></div><div><br/></div><div><b>Music Credits</b></div><div><br/></div><div>Music from <a href='https://filmmusic.io/' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;March of the Spoons&quot; by Kevin MacLeod (<a href='https://incompetech.com/' target='_blank' rel='noreferrer'>https://incompetech.com</a>) License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;Moonlight Hall&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div><div><br/></div><div>Music from <a href='https://filmmusic.io' target='_blank' rel='noreferrer'>https://filmmusic.io</a></div><div>&quot;The Forest and the Trees&quot; by Kevin MacLeod (<a href='https://incompetech.com' target='_blank' rel='noreferrer'>https://incompetech.com</a>)</div><div>License: CC BY (<a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noreferrer'>http://creativecommons.org/licenses/by/4.0/</a>)</div>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610964-ep-20-the-crossroads-bunny.mp3" length="14616814" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/umyfzx62nvikrfjv15anyzkajtlt?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">119dab27-4110-2caa-318e-8d439d1a1150</guid>
+    <pubDate>Thu, 28 Feb 2019 23:00:00 +0800</pubDate>
+    <itunes:duration>1215</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 19: A Romantic Burden</itunes:title>
+    <title>EP 19: A Romantic Burden</title>
+    <itunes:summary><![CDATA[A man faces his regrets beside his wife's final moments. Support this podcast]]></itunes:summary>
+    <description><![CDATA[A man faces his regrets beside his wife&apos;s final moments. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A man faces his regrets beside his wife&apos;s final moments. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610967-ep-19-a-romantic-burden.mp3" length="11340426" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/i4zsy6o6b5bcm9ulj15ktq5ek4ez?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">b7750594-c9bc-d9d0-b374-4ee7f1f196e3</guid>
+    <pubDate>Tue, 26 Feb 2019 12:23:00 +0800</pubDate>
+    <itunes:duration>942</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 18: Beyond The Edge</itunes:title>
+    <title>EP 18: Beyond The Edge</title>
+    <itunes:summary><![CDATA[A painter gets thrown to the edge of nothingness to reach the peak of his imagination.WARNING: This story is...very surreal. You may not understand it, and that's okay. I hope you enjoy the ride! Support this podcast]]></itunes:summary>
+    <description><![CDATA[A painter gets thrown to the edge of nothingness to reach the peak of his imagination.WARNING: This story is...very surreal. You may not understand it, and that&apos;s okay. I hope you enjoy the ride! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A painter gets thrown to the edge of nothingness to reach the peak of his imagination.WARNING: This story is...very surreal. You may not understand it, and that&apos;s okay. I hope you enjoy the ride! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610970-ep-18-beyond-the-edge.mp3" length="26076931" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/yxaq2962lbv3nc8nmdj91rk39ixp?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">f71dbd1c-e1d8-c3d7-38e1-444667f95767</guid>
+    <pubDate>Thu, 21 Feb 2019 23:00:00 +0800</pubDate>
+    <itunes:duration>2170</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 17: Ramen In The Rain</itunes:title>
+    <title>EP 17: Ramen In The Rain</title>
+    <itunes:summary><![CDATA[Me, her, two bowls of ramen and gratitude. Support this podcast]]></itunes:summary>
+    <description><![CDATA[Me, her, two bowls of ramen and gratitude. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Me, her, two bowls of ramen and gratitude. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610973-ep-17-ramen-in-the-rain.mp3" length="11026329" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/jx84wlhfm7pg92vozvangoft95gn?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">52a70f29-be0d-9d1e-41c2-9f6fc00897c8</guid>
+    <pubDate>Sun, 17 Feb 2019 23:00:00 +0800</pubDate>
+    <itunes:duration>915</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 16: Us, Constellations</itunes:title>
+    <title>EP 16: Us, Constellations</title>
+    <itunes:summary><![CDATA[A quick tale on the Sun and the Moon, and their constellations. Support this podcast]]></itunes:summary>
+    <description><![CDATA[A quick tale on the Sun and the Moon, and their constellations. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A quick tale on the Sun and the Moon, and their constellations. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610976-ep-16-us-constellations.mp3" length="5272914" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/fj9tjso9e5qycz7dgoj505yi2g3s?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">dfa228ff-bab9-eeab-3e18-bf24524ba6e3</guid>
+    <pubDate>Thu, 14 Feb 2019 00:16:00 +0800</pubDate>
+    <itunes:duration>436</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 15: Wali And The Deep</itunes:title>
+    <title>EP 15: Wali And The Deep</title>
+    <itunes:summary><![CDATA[The echo of the largest whale is overshadowed by the howl of something even more sinister... Support this podcast]]></itunes:summary>
+    <description><![CDATA[The echo of the largest whale is overshadowed by the howl of something even more sinister... <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[The echo of the largest whale is overshadowed by the howl of something even more sinister... <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610979-ep-15-wali-and-the-deep.mp3" length="10640762" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/4jkmn3cfnnh8dap9ij8b772a44e5?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">8d65a186-c154-aff4-8d86-65521b2bdd32</guid>
+    <pubDate>Sun, 10 Feb 2019 23:00:00 +0800</pubDate>
+    <itunes:duration>883</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 14: Celebrate The End</itunes:title>
+    <title>EP 14: Celebrate The End</title>
+    <itunes:summary><![CDATA[Two fireworks talk to each other about the end of their lives.UPDATE: Audio is now fixed! Previously, something bad happened to the audio, so I recorded the entire thing again. Hope you enjoy the episode!Side note, I left the notes at the end in their original format because the words there are normally unscripted, and are better off said naturally. if I can restore the audio from the original recording that would be great, I'll do it eventually for sure :) Support this podcast]]></itunes:summary>
+    <description><![CDATA[Two fireworks talk to each other about the end of their lives.UPDATE: Audio is now fixed! Previously, something bad happened to the audio, so I recorded the entire thing again. Hope you enjoy the episode!Side note, I left the notes at the end in their original format because the words there are normally unscripted, and are better off said naturally. if I can restore the audio from the original recording that would be great, I&apos;ll do it eventually for sure :) <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Two fireworks talk to each other about the end of their lives.UPDATE: Audio is now fixed! Previously, something bad happened to the audio, so I recorded the entire thing again. Hope you enjoy the episode!Side note, I left the notes at the end in their original format because the words there are normally unscripted, and are better off said naturally. if I can restore the audio from the original recording that would be great, I&apos;ll do it eventually for sure :) <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610982-ep-14-celebrate-the-end.mp3" length="11523178" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/bxwomlrpdo5lzhbhgkllv4bzuyqt?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">cd8f05e7-377e-51e2-0854-eed6052fde99</guid>
+    <pubDate>Thu, 07 Feb 2019 02:07:00 +0800</pubDate>
+    <itunes:duration>957</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 13: Burning Paintings</itunes:title>
+    <title>EP 13: Burning Paintings</title>
+    <itunes:summary><![CDATA[A boxer turned counselor. A man turned arsonist. An interrogation room for art.  Support this podcast]]></itunes:summary>
+    <description><![CDATA[A boxer turned counselor. A man turned arsonist. An interrogation room for art.  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A boxer turned counselor. A man turned arsonist. An interrogation room for art.  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610985-ep-13-burning-paintings.mp3" length="16311737" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/obrh8nownab21jgzn16md7y8dw8q?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">7b5f390e-b1e4-1510-efe9-f78fa6b3a729</guid>
+    <pubDate>Sun, 03 Feb 2019 00:07:00 +0800</pubDate>
+    <itunes:duration>1356</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 12: Wagging Tails</itunes:title>
+    <title>EP 12: Wagging Tails</title>
+    <itunes:summary><![CDATA[Kieran the stray dog buys some bread and listens to the gossip of others. Support this podcast]]></itunes:summary>
+    <description><![CDATA[Kieran the stray dog buys some bread and listens to the gossip of others. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Kieran the stray dog buys some bread and listens to the gossip of others. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610988-ep-12-wagging-tails.mp3" length="12721250" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/v8a85oviag8bmlzy47qrac3bhvxf?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">682a6c84-650f-7eb0-fa38-b623cb27d7d9</guid>
+    <pubDate>Fri, 01 Feb 2019 01:38:35 +0800</pubDate>
+    <itunes:duration>1057</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 11: Melody&#39;s Way</itunes:title>
+    <title>EP 11: Melody&#39;s Way</title>
+    <itunes:summary><![CDATA[A woman and her only treasure. A man and his longing for her. A lovely, lovely violin. Support this podcast]]></itunes:summary>
+    <description><![CDATA[A woman and her only treasure. A man and his longing for her. A lovely, lovely violin. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A woman and her only treasure. A man and his longing for her. A lovely, lovely violin. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610991-ep-11-melody-s-way.mp3" length="13434391" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/i3xx5kqlre4uq58ddyfq1zs9ekef?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">56e4110b-e749-412b-bee0-e8158c06e286</guid>
+    <pubDate>Sun, 27 Jan 2019 22:00:00 +0800</pubDate>
+    <itunes:duration>1116</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Season 2: Introduction</itunes:title>
+    <title>Season 2: Introduction</title>
+    <itunes:summary><![CDATA[Welcome back, My Dear Friend.I hope you've rested well over the holidays. Now, let's enjoy some stories, shall we?Welcome back to the Tempered Fables, my name is N.T. Cloever.Come, sit by the fire; let me tell you a story. Support this podcast]]></itunes:summary>
+    <description><![CDATA[Welcome back, My Dear Friend.I hope you&apos;ve rested well over the holidays. Now, let&apos;s enjoy some stories, shall we?Welcome back to the Tempered Fables, my name is N.T. Cloever.Come, sit by the fire; let me tell you a story. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Welcome back, My Dear Friend.I hope you&apos;ve rested well over the holidays. Now, let&apos;s enjoy some stories, shall we?Welcome back to the Tempered Fables, my name is N.T. Cloever.Come, sit by the fire; let me tell you a story. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610994-season-2-introduction.mp3" length="2198400" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/arqj92offg3d1e4zweh9eb8p63ps?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">a5c700e8-1f37-e667-ac08-8c3ebbf75854</guid>
+    <pubDate>Fri, 25 Jan 2019 00:43:05 +0800</pubDate>
+    <itunes:duration>180</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Reviewing Season 1: Creating A Narrative Podcast, Voices And Bloopers!</itunes:title>
+    <title>Reviewing Season 1: Creating A Narrative Podcast, Voices And Bloopers!</title>
+    <itunes:summary><![CDATA[To end 2018 on a good note, I've decided to share what I learned from making this podcast. It's a good first season I have to say.SIDE NOTE: When I said 'targets', it sounded demeaning for some reason. I used that term in a marketing sense, ie. the target market, the 'right listener'. You're still dear to me! Hope that clears it up! Support this podcast]]></itunes:summary>
+    <description><![CDATA[To end 2018 on a good note, I&apos;ve decided to share what I learned from making this podcast. It&apos;s a good first season I have to say.SIDE NOTE: When I said &apos;targets&apos;, it sounded demeaning for some reason. I used that term in a marketing sense, ie. the target market, the &apos;right listener&apos;. You&apos;re still dear to me! Hope that clears it up! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[To end 2018 on a good note, I&apos;ve decided to share what I learned from making this podcast. It&apos;s a good first season I have to say.SIDE NOTE: When I said &apos;targets&apos;, it sounded demeaning for some reason. I used that term in a marketing sense, ie. the target market, the &apos;right listener&apos;. You&apos;re still dear to me! Hope that clears it up! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5610997-reviewing-season-1-creating-a-narrative-podcast-voices-and-bloopers.mp3" length="23114741" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/85lk0girbwaliz23jg5jx623kt20?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">788134d6-cff4-940d-1a01-cbba548937ee</guid>
+    <pubDate>Sat, 15 Dec 2018 05:44:00 +0800</pubDate>
+    <itunes:duration>1923</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 10: Steps Of Giants</itunes:title>
+    <title>EP 10: Steps Of Giants</title>
+    <itunes:summary><![CDATA[Dr. Newt Leapfrogger the frog scientist dreamt of reaching what's out there beyond the sky. After a faint vision, he begins his adventure. Support this podcast]]></itunes:summary>
+    <description><![CDATA[Dr. Newt Leapfrogger the frog scientist dreamt of reaching what&apos;s out there beyond the sky. After a faint vision, he begins his adventure. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Dr. Newt Leapfrogger the frog scientist dreamt of reaching what&apos;s out there beyond the sky. After a faint vision, he begins his adventure. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611000-ep-10-steps-of-giants.mp3" length="25146867" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/j8nzwscrdxkv9e4z819pz0p858e8?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">be9369f6-4006-e640-ce67-75713b252d8f</guid>
+    <pubDate>Fri, 23 Nov 2018 09:28:54 +0800</pubDate>
+    <itunes:duration>2092</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 9: Your Life Is A Pinwheel</itunes:title>
+    <title>EP 9: Your Life Is A Pinwheel</title>
+    <itunes:summary><![CDATA[When the old meet the young, and the young meet the old.PS. I should start seriously marketing this, huh?- N.T. Cloever Support this podcast]]></itunes:summary>
+    <description><![CDATA[When the old meet the young, and the young meet the old.PS. I should start seriously marketing this, huh?- N.T. Cloever <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[When the old meet the young, and the young meet the old.PS. I should start seriously marketing this, huh?- N.T. Cloever <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611003-ep-9-your-life-is-a-pinwheel.mp3" length="12655440" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/y1sp8vkb99qb1gs7g7kbm6qow4ca?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">bf17fab4-1d62-e338-8196-daf4dd9b8d0f</guid>
+    <pubDate>Sat, 20 Oct 2018 09:37:44 +0800</pubDate>
+    <itunes:duration>1051</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 8: Lotus Of The Cloth</itunes:title>
+    <title>EP 8: Lotus Of The Cloth</title>
+    <itunes:summary><![CDATA[This is a tale told by the Bard: Lotus of the Cloth, Lady of the Lake. A retelling of a poem I performed live in Kuala Lumpur a few weeks ago.P.S. Now getting into voice talent work! Woo!  Support this podcast]]></itunes:summary>
+    <description><![CDATA[This is a tale told by the Bard: Lotus of the Cloth, Lady of the Lake. A retelling of a poem I performed live in Kuala Lumpur a few weeks ago.P.S. Now getting into voice talent work! Woo!  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[This is a tale told by the Bard: Lotus of the Cloth, Lady of the Lake. A retelling of a poem I performed live in Kuala Lumpur a few weeks ago.P.S. Now getting into voice talent work! Woo!  <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611006-ep-8-lotus-of-the-cloth.mp3" length="7372217" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/5ar2uexye0tptew6br9nhope9t68?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">e5f92d2f-cb21-1d97-9c1b-087df05880ab</guid>
+    <pubDate>Wed, 03 Oct 2018 09:13:33 +0800</pubDate>
+    <itunes:duration>611</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 7: Living Wildfire</itunes:title>
+    <title>EP 7: Living Wildfire</title>
+    <itunes:summary><![CDATA[A girl who can't speak talks to the world with dance.Finally a new episode! I went into a trance writing this one: I hope it brings you in as well. We all need a little bit of immersion, a little bit of dance!For more info, check out: temperedfables.com Support this podcast]]></itunes:summary>
+    <description><![CDATA[A girl who can&apos;t speak talks to the world with dance.Finally a new episode! I went into a trance writing this one: I hope it brings you in as well. We all need a little bit of immersion, a little bit of dance!For more info, check out: temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A girl who can&apos;t speak talks to the world with dance.Finally a new episode! I went into a trance writing this one: I hope it brings you in as well. We all need a little bit of immersion, a little bit of dance!For more info, check out: temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611009-ep-7-living-wildfire.mp3" length="12818428" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/0xmlb8c5fkbvfkyyap77sdgis5f2?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">0532fd7f-4913-dc23-315f-24f0fd571c79</guid>
+    <pubDate>Thu, 20 Sep 2018 10:26:13 +0800</pubDate>
+    <itunes:duration>1065</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 6: The Deadline</itunes:title>
+    <title>EP 6: The Deadline</title>
+    <itunes:summary><![CDATA[A man supposedly boards the wrong train, when all hell breaks loose. For more info, check out temperedfables.com! Support this podcast]]></itunes:summary>
+    <description><![CDATA[A man supposedly boards the wrong train, when all hell breaks loose. For more info, check out temperedfables.com! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A man supposedly boards the wrong train, when all hell breaks loose. For more info, check out temperedfables.com! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611012-ep-6-the-deadline.mp3" length="12402448" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/dijl10hrci1i6zy2b7s752dd2zwl?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">a0b95d02-1646-e965-145c-598ed399a7c8</guid>
+    <pubDate>Wed, 11 Jul 2018 15:00:00 +0800</pubDate>
+    <itunes:duration>1030</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 5: Patchwork Child</itunes:title>
+    <title>EP 5: Patchwork Child</title>
+    <itunes:summary><![CDATA[A boy with scars learns how to live despite of it, helping others with their own.Initially performed live at the Kuala Lumpur Performing Arts Centre, in front of a small audience. I'm happy to say that they enjoyed it! Inspired by Kintsugi, the Japanese art of repairing broken pottery with gold and silver dust.UPDATE: The Tempered Fables is now also available on the following platforms! - Apple Podcasts: https://itunes.apple.com/us/podcast/tempered-fables/id1400476035- Google Podcasts: https:...]]></itunes:summary>
+    <description><![CDATA[A boy with scars learns how to live despite of it, helping others with their own.Initially performed live at the Kuala Lumpur Performing Arts Centre, in front of a small audience. I&apos;m happy to say that they enjoyed it! Inspired by Kintsugi, the Japanese art of repairing broken pottery with gold and silver dust.UPDATE: The Tempered Fables is now also available on the following platforms! - Apple Podcasts: https://itunes.apple.com/us/podcast/tempered-fables/id1400476035- Google Podcasts: https://www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz- Breaker: https://www.breaker.audio/tempered-fables- Castbox: https://castbox.fm/channel/id1322662?country=us- Pocket Casts: https://pca.st/bphP- Radio Public: https://radiopublic.com/tempered-fables-6pLl32- Stitcher: https://www.stitcher.com/podcast/anchor-podcasts/tempered-fablesFor more info, check out: temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A boy with scars learns how to live despite of it, helping others with their own.Initially performed live at the Kuala Lumpur Performing Arts Centre, in front of a small audience. I&apos;m happy to say that they enjoyed it! Inspired by Kintsugi, the Japanese art of repairing broken pottery with gold and silver dust.UPDATE: The Tempered Fables is now also available on the following platforms! - Apple Podcasts: https://itunes.apple.com/us/podcast/tempered-fables/id1400476035- Google Podcasts: https://www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz- Breaker: https://www.breaker.audio/tempered-fables- Castbox: https://castbox.fm/channel/id1322662?country=us- Pocket Casts: https://pca.st/bphP- Radio Public: https://radiopublic.com/tempered-fables-6pLl32- Stitcher: https://www.stitcher.com/podcast/anchor-podcasts/tempered-fablesFor more info, check out: temperedfables.com <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611015-ep-5-patchwork-child.mp3" length="9580916" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/8z6h7kr6uf5eehn3xuw9n2fn3rd7?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">26ee2465-481c-4a9c-bcb2-7b924498a723</guid>
+    <pubDate>Wed, 04 Jul 2018 07:27:52 +0800</pubDate>
+    <itunes:duration>795</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 4: Mon Amour</itunes:title>
+    <title>EP 4: Mon Amour</title>
+    <itunes:summary><![CDATA[A recalling of romance, blurred between reality and dream. Support this podcast]]></itunes:summary>
+    <description><![CDATA[A recalling of romance, blurred between reality and dream. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A recalling of romance, blurred between reality and dream. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611018-ep-4-mon-amour.mp3" length="9123239" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/6k4b53gn18y7wrqvi6r1o9rg0ko6?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">505f049b-47e2-ea19-8445-80726df7e530</guid>
+    <pubDate>Wed, 13 Jun 2018 10:52:16 +0800</pubDate>
+    <itunes:duration>757</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 3: The End Continues</itunes:title>
+    <title>EP 3: The End Continues</title>
+    <itunes:summary><![CDATA[Death comes to take him, but he has a choice of who to die instead. Support this podcast]]></itunes:summary>
+    <description><![CDATA[Death comes to take him, but he has a choice of who to die instead. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Death comes to take him, but he has a choice of who to die instead. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611021-ep-3-the-end-continues.mp3" length="8089746" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/bq2dx6cahdwfqzk07uhbo7dfpvlm?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">d83e2200-be0f-0dce-ecbf-3ab4c2c01d69</guid>
+    <pubDate>Wed, 23 May 2018 07:34:49 +0800</pubDate>
+    <itunes:duration>671</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 2: Heaven Is Alive</itunes:title>
+    <title>EP 2: Heaven Is Alive</title>
+    <itunes:summary><![CDATA[A man has to answer three questions given by an All-Seeing Being, before passing through the gates of heaven. Support this podcast]]></itunes:summary>
+    <description><![CDATA[A man has to answer three questions given by an All-Seeing Being, before passing through the gates of heaven. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[A man has to answer three questions given by an All-Seeing Being, before passing through the gates of heaven. <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611024-ep-2-heaven-is-alive.mp3" length="6798562" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/nrtb9jrt40y4l7h0e95mkm57mt6f?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">2bdb4a10-aeee-8d56-bddf-b2abbebb47d7</guid>
+    <pubDate>Thu, 05 Apr 2018 08:33:00 +0800</pubDate>
+    <itunes:duration>563</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>EP 1: Luck, The Sage Of Dreams</itunes:title>
+    <title>EP 1: Luck, The Sage Of Dreams</title>
+    <itunes:summary><![CDATA[Luck, The Sage of Dreams, visits a remote tribe to experience tradition, new stories and an interesting group of characters.Thanks for listening! Support this podcast]]></itunes:summary>
+    <description><![CDATA[Luck, The Sage of Dreams, visits a remote tribe to experience tradition, new stories and an interesting group of characters.Thanks for listening! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[Luck, The Sage of Dreams, visits a remote tribe to experience tradition, new stories and an interesting group of characters.Thanks for listening! <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611027-ep-1-luck-the-sage-of-dreams.mp3" length="41981606" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/5u40qq4noyo01f05835tjbtzwtaf?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-644320</guid>
+    <pubDate>Sun, 18 Feb 2018 08:00:00 +0800</pubDate>
+    <itunes:duration>3495</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <itunes:title>Introducing The Tempered Fables!</itunes:title>
+    <title>Introducing The Tempered Fables!</title>
+    <itunes:summary><![CDATA[An introduction to the Tempered Fables: monthly short stories. This is a podcast to house the short stories, or fables I have made in my spare time. Under the pen name N.T. Cloever, coupled with some simple sound design, some self-recorded guitar instrumentals, I take you on a journey through my mind.The purpose of these fables is to get you thinking and leave you with a lesson to remember. For more information, do check out: temperedfables.comYou may also listen to this through the following...]]></itunes:summary>
+    <description><![CDATA[An introduction to the Tempered Fables: monthly short stories. This is a podcast to house the short stories, or fables I have made in my spare time. Under the pen name N.T. Cloever, coupled with some simple sound design, some self-recorded guitar instrumentals, I take you on a journey through my mind.The purpose of these fables is to get you thinking and leave you with a lesson to remember. For more information, do check out: temperedfables.comYou may also listen to this through the following platforms:- Apple Podcasts: itunes.apple.com/us/podcast/tempered-fables/id1400476035 - Google Podcasts: www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz- Breaker: www.breaker.audio/tempered-fables - Castbox: castbox.fm/channel/id1322662?country=us - Pocket Casts: pca.st/bphP - Radio Public: radiopublic.com/tempered-fables-6pLl32 - Stitcher: www.stitcher.com/podcast/anchor-podcasts/tempered-fables <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></description>
+    <content:encoded><![CDATA[An introduction to the Tempered Fables: monthly short stories. This is a podcast to house the short stories, or fables I have made in my spare time. Under the pen name N.T. Cloever, coupled with some simple sound design, some self-recorded guitar instrumentals, I take you on a journey through my mind.The purpose of these fables is to get you thinking and leave you with a lesson to remember. For more information, do check out: temperedfables.comYou may also listen to this through the following platforms:- Apple Podcasts: itunes.apple.com/us/podcast/tempered-fables/id1400476035 - Google Podcasts: www.google.com/podcasts?feed=aHR0cHM6Ly9hbmNob3IuZm0vcy8zMjU0NTljL3BvZGNhc3QvcnNz- Breaker: www.breaker.audio/tempered-fables - Castbox: castbox.fm/channel/id1322662?country=us - Pocket Casts: pca.st/bphP - Radio Public: radiopublic.com/tempered-fables-6pLl32 - Stitcher: www.stitcher.com/podcast/anchor-podcasts/tempered-fables <a href='https://www.buymeacoffee.com/cw2LbQe' target='_blank' rel='noreferrer'>Support this podcast</a>]]></content:encoded>
+    <enclosure url="https://www.buzzsprout.com/1374007/episodes/5611030-introducing-the-tempered-fables.mp3" length="1910665" type="audio/mpeg" />
+    <itunes:image href="https://storage.buzzsprout.com/76ecq1ma1is3c0oif26s7ntsol34?.jpg" />
+    <itunes:author>Norman Chella</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-644316</guid>
+    <pubDate>Fri, 16 Feb 2018 08:00:00 +0800</pubDate>
+    <itunes:duration>156</itunes:duration>
+    <itunes:keywords></itunes:keywords>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType></itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
