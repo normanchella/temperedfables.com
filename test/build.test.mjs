@@ -160,7 +160,13 @@ test("show notes: every episode page has a sanitised Show notes disclosure; EP 3
   for (const e of RESULT.items) {
     const html = await read(`episodes/${e.slug}/index.html`);
     const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
-    assert.doesNotMatch(main, /<script|\son[a-z]+=|style="(?!background:|--minw|width:|grid-column)/i, e.title);
+    assert.doesNotMatch(main, /<script|\son[a-z]+=/i, e.title);
+    // the feed's own markup lives in the notes bodies: no inline styles or attributes but a safe href there
+    for (const wrapped of main.match(/<div class="notes-body">[\s\S]*?<\/div><\/details>/g) || []) {
+      const body = wrapped.replace(/^<div class="notes-body">|<\/div><\/details>$/g, "");
+      assert.doesNotMatch(body, /style=|class=|target=|<(?!\/?(p|a|b|i|em|strong|u|br|ul|ol|li|blockquote|div)\b)/i, e.title);
+      for (const a of body.match(/<a\b[^>]*>/g) || []) assert.match(a, /^<a( href="(https?:|mailto:)[^"]*" rel="noopener")?>$/, e.title);
+    }
     if (e.notes.length) assert.match(main, /<summary>Show notes<\/summary>/, e.title);
   }
   const ep31 = RESULT.items.find((e) => e.number === 31);

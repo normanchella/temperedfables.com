@@ -466,7 +466,7 @@ function stripSVG(S, opts) {
   const { items, TOTAL, ARCG, G, PICKS } = S;
   const W = 1200;
   const arcH = opts.arcs ? Math.min(150, W * 0.11) : 0;
-  const topPad = opts.picks ? 72 : 10;
+  const topPad = opts.picks ? 108 : 10;
   const y0 = topPad + arcH, sh = opts.stripH || 54, H = y0 + sh + 46;
   const usable = W - 2;
   const pos = {};
@@ -475,8 +475,12 @@ function stripSVG(S, opts) {
   const k = usable / (x - 1);
   x = 1;
   items.forEach((e) => { const p = pos[e.slug]; p.w *= k; p.x = x; p.c = x + p.w / 2; x += p.w; });
+  // The shapes stretch across the column (preserveAspectRatio="none", strokes don't scale); every word
+  // and pen mark sits in an HTML overlay placed by %, so type stays at its real size at any width.
+  const pc = (u) => ((u / W) * 100).toFixed(3) + "%";
+  const ov = [];
   const pid = opts.id + "-hatch";
-  let s = `<svg class="strip" id="${opts.id}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="--minw:${opts.minW || 0}px" role="group" aria-label="The temper strip: all ${items.length} stories in order, oldest first">`;
+  let s = `<svg class="strip" id="${opts.id}" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" width="100%" height="${H}" role="group" aria-label="The temper strip: all ${items.length} stories in order, oldest first">`;
   s += `<defs><pattern id="${pid}" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)"><line x1="0" y1="0" x2="0" y2="4" stroke="#22232F" stroke-width=".55" stroke-opacity=".2"/></pattern></defs>`;
   if (opts.arcs) {
     s += `<g class="arcs">`;
@@ -497,52 +501,54 @@ function stripSVG(S, opts) {
     const hitY = y0 - (opts.arcs ? arcH : topPad), hitH = (opts.arcs ? arcH : topPad) + sh + 8;
     s += `<a class="seg" href="${epHref(e)}" data-slug="${e.slug}" aria-label="${escapeHtml(`${e.title}, ${mins(e.durationSec)}`)}">`
       + `<rect class="hit" x="${p.x.toFixed(2)}" y="${hitY}" width="${p.w.toFixed(2)}" height="${hitH}" fill="transparent"/>`
-      + `<rect class="segr" x="${p.x.toFixed(2)}" y="${y0}" width="${p.w.toFixed(2)}" height="${sh}" fill="${e.col}" stroke="#22232F" stroke-width=".6"/>`
+      + `<rect class="segr" x="${p.x.toFixed(2)}" y="${y0}" width="${p.w.toFixed(2)}" height="${sh}" fill="${e.col}" stroke="#22232F" stroke-width=".6" vector-effect="non-scaling-stroke"/>`
       + `<rect x="${p.x.toFixed(2)}" y="${y0}" width="${p.w.toFixed(2)}" height="${sh}" fill="url(#${pid})" pointer-events="none"/>`
-      + `<line x1="${p.x.toFixed(2)}" x2="${(p.x + p.w).toFixed(2)}" y1="${y0 + 3.5}" y2="${y0 + 3.5}" stroke="#F2EDE2" stroke-opacity=".45" stroke-width="1" pointer-events="none"/>`
-      + (e.genres.length && opts.arcs ? `<circle cx="${p.c.toFixed(1)}" cy="${y0 - 3}" r="2.2" fill="var(--ink)" pointer-events="none"/>` : "")
+      + `<line x1="${p.x.toFixed(2)}" x2="${(p.x + p.w).toFixed(2)}" y1="${y0 + 3.5}" y2="${y0 + 3.5}" stroke="#F2EDE2" stroke-opacity=".45" stroke-width="1" vector-effect="non-scaling-stroke" pointer-events="none"/>`
+      + (e.genres.length && opts.arcs ? `<line class="gdot" x1="${p.c.toFixed(1)}" x2="${p.c.toFixed(1)}" y1="${y0 - 5}" y2="${y0 - 1}" stroke="var(--ink)" stroke-width="4" vector-effect="non-scaling-stroke" pointer-events="none"/>` : "")
       + `</a>`;
   });
-  s += `</g><rect x="1" y="${y0}" width="${usable}" height="${sh}" fill="none" stroke="var(--ink)" stroke-width="1.2" pointer-events="none"/>`;
-  // year ticks; a year label that would come within 8 px of a placed label is skipped (its tick stays)
+  s += `</g><rect x="1" y="${y0}" width="${usable}" height="${sh}" fill="none" stroke="var(--ink)" stroke-width="1.2" vector-effect="non-scaling-stroke" pointer-events="none"/>`;
+  // year ticks, labels in the overlay: the end label first; a year label that would come within
+  // 8 px of a placed one at the narrowest unscrolled width (~330 px for the episode strip) is skipped (its tick stays)
   const last = items[items.length - 1], pl = pos[last.slug];
   const endLabel = `${MONTHS[+last.date.slice(5, 7) - 1]} ${last.year}`;
-  const tw = (t) => t.length * 7.2;
-  s += `<g class="axis"><text x="${(pl.x + pl.w).toFixed(1)}" y="${y0 + sh + 24}" font-size="13" text-anchor="end">${endLabel}</text>`;
+  const narrow = opts.minW || 1100;               // px: the strip is never drawn narrower than this... except unscrolled on tablets
+  const unit = (W / Math.min(narrow, opts.stripH === 30 ? 330 : 640)); // viewBox units per px at the narrowest unscrolled width
+  const tw = (t) => (t.length * 7.4 + 8) * unit;
+  ov.push(`<span class="ax end" style="left:${pc(pl.x + pl.w)};top:${y0 + sh + 10}px">${endLabel}</span>`);
   const placed = [[pl.x + pl.w - tw(endLabel), pl.x + pl.w]];
   [...new Set(items.map((e) => e.year))].forEach((y, yi) => {
     const f = items.find((e) => e.year === y), p = pos[f.slug];
-    s += `<line x1="${p.x.toFixed(1)}" x2="${p.x.toFixed(1)}" y1="${y0 + sh}" y2="${y0 + sh + 12}" stroke="var(--ink)" stroke-width="1"/>`;
+    s += `<line x1="${p.x.toFixed(1)}" x2="${p.x.toFixed(1)}" y1="${y0 + sh}" y2="${y0 + sh + 12}" stroke="var(--ink)" stroke-width="1" vector-effect="non-scaling-stroke"/>`;
     const label = yi === 0 ? `${MONTHS[+f.date.slice(5, 7) - 1]} ${y}` : y;
-    const bx = [p.x + 4, p.x + 4 + tw(label)];
-    if (!placed.some((q) => bx[0] < q[1] + 8 && q[0] < bx[1] + 8)) {
+    const bx = [p.x, p.x + tw(label)];
+    if (!placed.some((q) => bx[0] < q[1] && q[0] < bx[1])) {
       placed.push(bx);
-      s += `<text x="${(p.x + 4).toFixed(1)}" y="${y0 + sh + 24}" font-size="13">${label}</text>`;
+      ov.push(`<span class="ax" style="left:${pc(p.x)};top:${y0 + sh + 10}px">${label}</span>`);
     }
   });
-  s += `</g>`;
   if (opts.picks) {
-    let lastC = -99, lastRow = 1;
-    s += `<g class="picks">`;
+    // neighbours closer than a pen circle at the narrowest unscrolled width step up a row, so no two circles touch
+    // (greedy: each circle takes the lowest of three rows whose last circle is far enough away)
+    const near = 34 * unit, ROWS = [82, 50, 18], lastIn = ROWS.map(() => -9999);
     PICKS.slice().sort((a, b) => a.ep.i - b.ep.i).forEach((pk) => {
       const p = pos[pk.ep.slug];
-      const row = p.c - lastC < 34 && lastRow === 0 ? 1 : 0; lastC = p.c; lastRow = row;
-      const cy = row ? 18 : 46;
-      s += `<path class="pen warm" d="${penCircle(p.c, cy, 13, 13, pk.k * 7 + 3)}"/>`
-        + `<text class="picknum" x="${p.c.toFixed(1)}" y="${cy + 5}" text-anchor="middle" font-size="15">${pk.k}</text>`
-        + `<line x1="${p.c.toFixed(1)}" x2="${p.c.toFixed(1)}" y1="${cy + 15}" y2="${y0 - 1}" stroke="var(--bronzeInk)" stroke-width=".9"/>`;
+      let row = ROWS.findIndex((_, r) => p.c - lastIn[r] >= near);
+      if (row < 0) row = lastIn.indexOf(Math.min(...lastIn));
+      lastIn[row] = p.c;
+      const cy = ROWS[row];
+      s += `<line x1="${p.c.toFixed(1)}" x2="${p.c.toFixed(1)}" y1="${cy + 15}" y2="${y0 - 1}" stroke="var(--bronzeInk)" stroke-width=".9" vector-effect="non-scaling-stroke"/>`;
+      ov.push(`<span class="pk" data-k="${pk.k}" style="left:${pc(p.c)};top:${cy - 15}px"><svg viewBox="-15 -15 30 30" aria-hidden="true"><path class="pen warm" d="${penCircle(0, 0, 13, 13, pk.k * 7 + 3)}"/></svg><span class="picknum">${pk.k}</span></span>`);
     });
-    s += `</g>`;
   }
-  s += `<g class="marks">`;
   if (opts.focus && pos[opts.focus]) {
-    const p = pos[opts.focus], rx = Math.max(14, p.w / 2 + 8);
-    s += `<path class="pen focus" d="${penCircle(p.c, y0 + sh / 2, rx, sh / 2 + 11, opts.focus.length * 13 + 5)}"/>`
-      + `<line x1="${p.c.toFixed(1)}" x2="${p.c.toFixed(1)}" y1="${y0 + sh + 11}" y2="${H}" stroke="var(--blueInk)" stroke-width="1"/>`
-      + `<circle cx="${p.c.toFixed(1)}" cy="${H - 2}" r="2.2" fill="var(--blueInk)"/>`;
+    const p = pos[opts.focus];
+    s += `<line x1="${p.c.toFixed(1)}" x2="${p.c.toFixed(1)}" y1="${y0 + sh + 11}" y2="${H - 3}" stroke="var(--blueInk)" stroke-width="1" vector-effect="non-scaling-stroke"/>`;
+    ov.push(`<span class="fc" style="left:${pc(p.c)};top:${y0 - 11}px;height:${sh + 22}px;--w:${pc(p.w)}"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="pen focus" vector-effect="non-scaling-stroke" d="${penCircle(50, 50, 46, 46, opts.focus.length * 13 + 5)}"/></svg></span>`
+      + `<span class="fcdot" style="left:${pc(p.c)};top:${H - 5}px"></span>`);
   }
-  s += `</g></svg>`;
-  return `<div class="scroller">${s}</div>`;
+  s += `</svg>`;
+  return `<div class="scroller"><div class="stripbox" style="--minw:${opts.minW || 0}px;height:${H}px">${s}<div class="strip-ov" aria-hidden="true">${ov.join("")}</div></div></div>`;
 }
 
 /* ============================ THE CONSTELLATION (static plate) ============================ */
