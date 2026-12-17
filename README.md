@@ -1,88 +1,83 @@
-# Tempered Fables — static site
+# Tempered Fables: static site
 
 A lean, hand-coded static site for **Tempered Fables**, generated from the
 show's Buzzsprout RSS feed. A *Wisteria* layer of the Eterna garden.
 
-It auto-creates a page per episode, an episode index, playlists (by genre
-and by season), an about page, and a persistent audio player — all from the
-feed. No framework, no database.
+The design is **Temper Colours II**: smoked paper and eventide ink, with the
+real tempering colours of steel (pale straw → bronze → peacock → blue) as the
+one accent family. Every story sits on the **temper strip** (all of them end to
+end, oldest first, each as wide as it is long), and Cloever's eight Personal
+Recommendations form a numbered listening route on an engraved star-atlas plate.
+
+No framework, no database, no dependencies (Node 18+ built-ins only).
 
 ## Quick start
 
 ```bash
-cd temperedfables.com
-npm run build      # generates ./dist from the live RSS (falls back to cache offline)
+npm run build      # generates ./dist from the live RSS (falls back to feed-cache.rss offline)
 npm run serve      # builds, then previews at http://localhost:8080
+npm test           # unit tests for the generator (node --test)
 ```
-
-There are no dependencies to install — it uses only built-in Node 18+ APIs.
 
 ## How it works
 
 ```
-content.json       ← editable site text (title, tagline, links) — edit this
-build.mjs          ← the generator (fetch RSS → parse → write ./dist)
+content.json       ← editable site text (title, tagline, pen name, links)
+build.mjs          ← the generator: fetch RSS → parse and clean → write ./dist
+                     (also a module: its helpers are exported for the tests)
 feed-cache.rss     ← offline fallback + last-known-good copy of the feed
 src/
-  styles.css       ← all styling + brand tokens (top of the file)
+  styles.css       ← all styling; palette and type tokens at the top
+  app.js           ← page enhancements (strip, constellation, filters, page swap, Lamplight)
   player.js        ← the persistent audio player
-  about.html       ← editable About page copy (long-form prose)
+  picks.json       ← Cloever's eight picks and their one-line pitches (his 2020 quick guide)
+  quotes.json      ← the two fire quotes (same source)
+  about.html       ← the About page body
+  cover.jpg        ← the show cover (shown once, on the home page)
+  og.jpg           ← 1200×630 share image (the whole cover, centred on ink)
+test/              ← node --test unit tests + a show-notes fixture
 serve.mjs          ← tiny local preview server
-dist/              ← generated output — this is what you deploy (git-ignored)
-.github/workflows/rebuild.yml  ← scheduled rebuild so new episodes appear
+dist/              ← generated output: what gets deployed (git-ignored)
+.github/workflows/rebuild.yml  ← daily rebuild, publishes dist/ to the `built` branch
 ```
 
+### Pages written
+`/` · `/where-to-start/` · `/episodes/` · `/episodes/<slug>/` (one per episode,
+same slugs as before) · `/playlists/` · `/playlists/<genre>/` ·
+`/playlists/season-1/` and `/season-4/` (small pages: the feed's season numbers
+are wrong, so seasons aren't tracked) · `/about/` · `404.html` · `sitemap.xml` ·
+`robots.txt` · `episodes.json`.
+
+Every page is real HTML that reads without JavaScript: the strip is a
+server-drawn SVG whose segments link to their stories, the constellation is a
+static plate whose stars link to the picks, and the library lists every story.
+Controls that only work with JavaScript carry `data-needs-js hidden` until
+`src/app.js` turns them on.
+
+### What the generator cleans
+- **Loglines** from the feed's notes, as the content pack did: the first
+  ~200 characters cut back to a sentence end, then "In this episode…",
+  "Support this podcast", "Subscribe here!", "Rate us on Podchaser!",
+  "Discuss this episode on Kyrie!", genre/warning lines, music credits and
+  "P.S." tails removed. Text is decoded fully, then escaped once.
+- **Dates** in Asia/Kuala_Lumpur (EP 31 is 18 Dec 2019).
+- **Episode numbers** from the title (`EP 31:`), never `itunes:episode`.
+  Journals, intros and the special are labelled by kind.
+- **Genres**: trailing `!`/`?` dropped; "Horror? Speculative horror?" is one
+  genre, "Speculative horror"; Magic and Magical stay two.
+- **Show notes** are sanitised to a small allowlist (links kept with a safe
+  `href`; scripts, iframes, event handlers and inline styles removed). Music
+  credits go in their own "Music credits" disclosure.
+
 ## Editing your text
-- **Site copy** (title, tagline, kicker, subscribe links): `content.json`.
-- **About page** (long-form): `src/about.html`.
-- **Episodes**: not edited here — they come from the RSS feed automatically.
+- **Site copy** (title, tagline, pen name, subscribe links): `content.json`.
+- **About page**: `src/about.html`.
+- **Cloever's picks and quotes**: `src/picks.json`, `src/quotes.json`.
+- **Episodes**: not edited here; they come from the RSS feed automatically.
 
-After editing, run `npm run build` (or just push — the Action rebuilds).
-
-The generator tries the **live feed** first
-(`https://feeds.buzzsprout.com/1374007.rss`). On success it refreshes
-`feed-cache.rss`; if the network is unavailable it builds from that cache.
-This sandbox has no outbound network, so the included `dist` was built from
-the cache (5 episodes). **Your first real build will pull all 42.**
+After editing, run `npm run build` (or just push: the Action rebuilds).
 
 ## New episodes appear automatically
-
-Because Buzzsprout updates the RSS feed when you publish, the site just needs
-to rebuild. The included GitHub Actions workflow rebuilds **daily** (and on
-every push, and on demand). New episodes show up without you touching code.
-
-Change the cadence by editing the `cron` line in `.github/workflows/rebuild.yml`.
-
-## Deploying
-
-You decided to keep the code on GitHub. Two good hosts:
-
-### Option A — GitHub Pages (simplest, all-in-one)
-1. Push this folder to a GitHub repo.
-2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. The included workflow builds `dist` and deploys it. Done.
-4. Add your custom domain under Settings → Pages (point `temperedfables.com`
-   DNS at GitHub per their docs).
-
-### Option B — Cloudflare Pages (faster network; great if your DNS is on Cloudflare)
-1. Push to GitHub.
-2. In Cloudflare Pages, **Connect to Git** → pick the repo.
-3. Build command: `npm run build` · Output directory: `dist`.
-4. Add `temperedfables.com` as a custom domain (automatic if DNS is on Cloudflare).
-5. For scheduled rebuilds, create a **Deploy Hook** and ping it on a cron —
-   see the commented block at the bottom of the workflow file.
-
-Either way the deploy is a folder of static files, so you can switch hosts
-anytime.
-
-## Customising
-
-- **Brand colours / fonts:** the tokens at the top of `src/styles.css`.
-  This site uses the **Wisteria Eventide (Universe -1)** palette and type
-  from the Eterna Brand Design Guide v1.0 — violet-black `#120e18`, orchid
-  `#e8b4f8` titles, wisteria-purple `#c49cff` accent, body **Lora**, headings
-  **Cormorant Garamond** (loaded from Google Fonts).
-- **Show metadata, links, pen name:** the `CONFIG` object at the top of
-  `build.mjs`.
-- **About page:** edit `src/about.html`.
-- **Player speeds, behaviour:** `src/player.js`.
+Buzzsprout updates the RSS feed when an episode is published; the workflow
+rebuilds **daily** (and on every push to main, and on demand), then publishes
+`dist/` to the `built` branch, which the Cloudflare Worker serves.
