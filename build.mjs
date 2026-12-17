@@ -342,6 +342,7 @@ function makeSite({ channel, items }, { content, picks, quotes }) {
   const byNum = (n) => items.find((e) => e.number === n);
   const PICKS = picks.items.map((p, k) => ({ ...p, k: k + 1, ep: byNum(p.number) })).filter((p) => p.ep);
   const PICKSET = new Map(PICKS.map((p) => [p.ep.slug, p.k]));
+  items.forEach((e) => (e.pick = PICKSET.get(e.slug) || null));
   const TOTAL = items.reduce((s, e) => s + e.durationSec, 0) || 1;
   const G = {};
   items.forEach((e) => e.genres.forEach((g) => (G[g] = G[g] || []).push(e)));
@@ -360,7 +361,7 @@ const CORNERS = '<span class="corner tl"></span><span class="corner tr"></span><
 
 /** A Play control. Without JS it is a plain link to the mp3; player.js takes it over. */
 const playBtn = (e, cls = "btn", label = "Play") =>
-  `<a class="${cls} play-btn" href="${escapeHtml(e.audio)}" data-audio="${escapeHtml(e.audio)}" data-title="${escapeHtml(e.title)}" data-image="${escapeHtml(e.image)}" data-slug="${e.slug}">${ICON_PLAY}<span>${label}</span></a>`;
+  `<a class="${cls} play-btn" href="${escapeHtml(e.audio)}" data-audio="${escapeHtml(e.audio)}" data-title="${escapeHtml(e.title)}" data-image="${escapeHtml(e.image)}" data-slug="${e.slug}" data-colour="${e.col}" data-duration="${e.durationSec}"${e.pick ? ` data-pick="${e.pick}"` : ""}>${ICON_PLAY}<span>${label}</span></a>`;
 const swDot = (col) => `<span class="sw-dot" style="background:${col}"></span>`;
 const epHref = (e) => `/episodes/${e.slug}/`;
 /** The last two words of a title never part (no title ends on one word alone). Text unchanged. */
@@ -429,16 +430,17 @@ function footer(S) {
 }
 
 /* The persistent player bar (v0's element ids, so src/player.js keeps working). Hidden until the first Play. */
+const ICO_PREV = '<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="1.6" height="9" fill="currentColor"/><path d="M10.5 1.5 L3.6 6 L10.5 10.5 Z" fill="currentColor"/></svg>';
+const ICO_NEXT = '<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="8.9" y="1.5" width="1.6" height="9" fill="currentColor"/><path d="M1.5 1.5 L8.4 6 L1.5 10.5 Z" fill="currentColor"/></svg>';
 const playerBar = `<div id="player" class="player" hidden>
   <div class="wrap">
-    <img id="pl-art" class="pl-art" alt="">
     <div class="pl-ctl">
-      <button id="pl-prev" class="pl-btn" type="button" title="Previous" aria-label="Previous">⏮</button>
-      <button id="pl-play" class="pl-btn pl-play" type="button" title="Play/Pause" aria-label="Play or pause">▶</button>
-      <button id="pl-next" class="pl-btn" type="button" title="Next" aria-label="Next">⏭</button>
+      <button id="pl-prev" class="pl-btn" type="button" title="Previous" aria-label="Previous">${ICO_PREV}</button>
+      <button id="pl-play" class="pl-btn pl-play" type="button" title="Play" aria-label="Play">${ICON_PLAY}</button>
+      <button id="pl-next" class="pl-btn" type="button" title="Next" aria-label="Next">${ICO_NEXT}</button>
     </div>
-    <div class="pnow"><small>Now playing</small><b id="pl-title" class="pl-title"></b></div>
-    <div class="pseek"><span id="pl-cur" class="pl-time">0:00</span><input id="pl-seek" class="pl-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek"><span id="pl-dur" class="pl-time">0:00</span></div>
+    <div class="pnow"><small><span class="pl-sw" id="pl-sw"></span><span id="pl-state">Paused</span> <span id="pl-route" hidden></span></small><b id="pl-title" class="pl-title"></b></div>
+    <div class="pseek"><span id="pl-cur" class="pl-time">0:00</span><input id="pl-seek" class="pl-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek"><span id="pl-dur" class="pl-time">0:00</span></div>
     <button id="pl-rate" class="prate" type="button" title="Playback speed" aria-label="Playback speed">1×</button>
   </div>
   <audio id="pl-audio" preload="none"></audio>
@@ -754,7 +756,9 @@ const LORE = { 31: { name: "Gojarna", fact: "otherwise known in the world of Tem
 function episodePage(S, e) {
   const { items, PICKSET } = S;
   const prev = items[e.i - 1], next = items[e.i + 1];
-  const lore = LORE[e.number];
+  // the Lore row only when it adds something: EP 31's logline already says Gojarna is Eternal Winter (Edenra, 17 Dec)
+  const lore0 = LORE[e.number];
+  const lore = lore0 && !(e.logline.includes(lore0.name) && /eternal winter/i.test(e.logline)) ? lore0 : null;
   const title = e.number === 31 ? `Journey To <em>Gojarna</em> Of The Northern Islands` : escapeHtml(e.short);
   const pk = PICKSET.get(e.slug);
   const pn = (x, dir) => x
