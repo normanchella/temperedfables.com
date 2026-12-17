@@ -163,7 +163,8 @@
     el.cur.textContent = fmt(A.currentTime);
     if (A.duration && isFinite(A.duration)) {
       el.seek.value = Math.round((1000 * A.currentTime) / A.duration);
-      const t = cur(); if (t && t.pick && A.currentTime / A.duration > 0.9) markHeard(t.slug);
+      // only while it plays: restoring a saved position past 90 % must not re-mark a pick the visitor cleared
+      const t = cur(); if (t && t.pick && !A.paused && A.currentTime / A.duration > 0.9) markHeard(t.slug);
     }
   });
   A.addEventListener("loadedmetadata", () => { if (isFinite(A.duration)) el.dur.textContent = fmt(A.duration); });

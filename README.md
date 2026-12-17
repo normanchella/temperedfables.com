@@ -54,6 +54,33 @@ static plate whose stars link to the picks, and the library lists every story.
 Controls that only work with JavaScript carry `data-needs-js hidden` until
 `src/app.js` turns them on.
 
+### The player keeps playing while you browse
+`src/player.js` owns the bar at the foot of every page (hidden until the first
+Play). `src/app.js` intercepts clicks on internal links, fetches the next page,
+swaps `<main>`, the title, head tags and nav, and calls `pushState`; back and
+forward use `popstate`. The bar and its `<audio>` sit outside `<main>`, so the
+same element keeps playing. External links, new-tab clicks (modifier keys,
+middle click), downloads, file links (mp3, xml, json…) and hash-only links
+behave normally; if the fetch fails, the browser navigates the plain way.
+After a swap the page's strip, constellation and filters start up again and
+focus moves to the new page's `h1`.
+
+On a full reload (or with app.js missing) the player restores the story,
+position and speed from `sessionStorage`, paused, with a Resume control: it
+never autoplays. "Play from 1" / "Continue from N" queue Cloever's picks; the
+queue lives in the player, so it survives page swaps. A pick counts as heard
+when it ends (or passes 90 %); heard picks are kept in `localStorage`
+(`tf-route-heard-v1`). Lamplight is remembered in `localStorage` (`tf-lamp`).
+
+### Tests
+- `npm test`: the generator's unit tests (`node --test`).
+- `TF_BROWSER=1 PW=<node_modules with playwright-core>/ node test/browser.mjs`:
+  the browser suite, against `dist/` served by `serve.mjs` (port 8091; set
+  `CHROMIUM=` to your Chromium). Run `npm run build:offline` first. It stubs
+  every `.mp3` with a generated WAV (with Range support) and Google Fonts
+  with an empty stylesheet. Under `npm test` this file reports one skipped test.
+  Results per run are in `test/RESULTS.md`.
+
 ### What the generator cleans
 - **Loglines** from the feed's notes, as the content pack did: the first
   ~200 characters cut back to a sentence end, then "In this episode…",

@@ -255,7 +255,8 @@ async function main() {
     await p.reload(); await sleep(400);
     const c2 = await p.evaluate(() => document.querySelectorAll("#route .tickmark").length);
     ok(c.ls === "[]" && c.ticks === 0 && c2 === 0, "C14 Clear heard empties the store, and it stays clear after a reload", JSON.stringify({ ...c, afterReload: c2 }));
-    await p.goto(BASE + PAGES.ep5); await p.click("main .play-btn"); await sleep(400);
+    // (EP 5 is pick 3, so its Play would just resume the queued route item: use a story that isn't a pick)
+    await p.goto(BASE + "/episodes/"); await p.click(".lrow:not([data-pick]) .play-btn"); await sleep(400);
     const rr = await p.evaluate(() => ({ route: window.TFPlayer.route, lbl: document.getElementById("pl-route").hidden }));
     ok(rr.route === false && rr.lbl, "C14 playing a single story elsewhere leaves the route", JSON.stringify(rr));
     // C15 colours: stars, strip segments and library rows share one colour each
