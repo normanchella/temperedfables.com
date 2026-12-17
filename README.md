@@ -78,7 +78,8 @@ when it ends (or passes 90 %); heard picks are kept in `localStorage`
   the browser suite, against `dist/` served by `serve.mjs` (port 8091; set
   `CHROMIUM=` to your Chromium). Run `npm run build:offline` first. It stubs
   every `.mp3` with a generated WAV (with Range support) and Google Fonts
-  with an empty stylesheet. Under `npm test` this file reports one skipped test.
+  with an empty stylesheet. `npm test` doesn't run it (run alone under
+  `node --test` without `TF_BROWSER=1`, it reports itself as skipped).
   Results per run are in `test/RESULTS.md`.
 
 ### What the generator cleans
