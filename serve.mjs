@@ -25,4 +25,4 @@ http.createServer(async (req, res) => {
       res.end(fallback);
     } catch { res.writeHead(404); res.end("404"); }
   }
-}).listen(8080, () => console.log("→ Preview at http://localhost:8080"));
+}).listen(+process.env.PORT || 8080, () => console.log(`→ Preview at http://localhost:${+process.env.PORT || 8080}`));

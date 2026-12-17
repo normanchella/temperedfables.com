@@ -31,10 +31,12 @@
   const LKEY = "tf-lamp";
   function setLamp(on, store) {
     document.documentElement.dataset.theme = on ? "lamp" : "day";
-    const b = $("#lamp"); if (b) b.setAttribute("aria-pressed", String(on));
+    const b = $("#lamp"); if (b) { b.hidden = false; b.setAttribute("aria-pressed", String(on)); }
     if (store) try { localStorage.setItem(LKEY, on ? "1" : "0"); } catch (e) {}
   }
-  try { if (localStorage.getItem(LKEY) === "1") setLamp(true); } catch (e) {}
+  let lamp0 = false;
+  try { lamp0 = localStorage.getItem(LKEY) === "1"; } catch (e) {}
+  setLamp(lamp0);
   document.addEventListener("click", (ev) => {
     if (ev.target.closest && ev.target.closest("#lamp")) setLamp(document.documentElement.dataset.theme !== "lamp", true);
   });
