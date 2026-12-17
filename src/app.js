@@ -242,6 +242,7 @@
     return u;
   }
   let swapping = 0;
+  let shown = location.pathname + location.search;   // the page whose <main> is on screen
   async function swap(url, push) {
     const my = ++swapping;
     let doc;
@@ -255,6 +256,7 @@
       return;
     }
     if (my !== swapping) return;
+    shown = url.pathname + url.search;
     if (push) {
       history.replaceState({ ...(history.state || {}), y: scrollY }, "");
       history.pushState({ tf: 1, y: 0 }, "", url.href);
@@ -291,7 +293,8 @@
     ev.preventDefault();
     swap(u, true);
   });
-  window.addEventListener("popstate", () => swap(new URL(location.href), false));
+  // a hash-only move (same page) also fires popstate: let the browser scroll to the anchor, don't refetch
+  window.addEventListener("popstate", () => { if (location.pathname + location.search === shown) return; swap(new URL(location.href), false); });
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   history.replaceState({ ...(history.state || {}), tf: 1 }, "");
 

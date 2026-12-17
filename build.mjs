@@ -378,6 +378,7 @@ function head(S, { title, desc, pathname, type = "website", noindex = false }) {
 <html lang="en-GB" data-theme="day">
 <head>
 <meta charset="utf-8">
+<script>try{if(localStorage.getItem("tf-lamp")==="1")document.documentElement.dataset.theme="lamp"}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${t}</title>
 <meta name="description" content="${d}">
@@ -837,6 +838,20 @@ function seasonStub(S, n) {
   return page(S, { page: "season", title: `Season ${n} · ${S.content.title}`, desc: "Seasons aren't tracked; see all stories.", pathname: `/playlists/season-${n}/`, noindex: true, body });
 }
 
+// v0 playlist addresses that genre normalisation renamed: keep old links working
+const MOVED_PLAYLISTS = { "horror-speculative-horror": "speculative-horror" };
+function movedStub(S, from, to) {
+  const body = `<section class="view" id="v-moved">
+  <div class="wrap">
+    <div class="bigplate small">${CORNERS}
+      <div class="platehead"><h1>This playlist has moved</h1></div>
+      <p class="lead">See <a href="/playlists/${to}/">its new page</a>, or <a href="/episodes/">all stories</a>.</p>
+    </div>
+  </div>
+</section>`;
+  return page(S, { page: "season", title: `Playlist moved · ${S.content.title}`, desc: "This playlist has moved.", pathname: `/playlists/${from}/`, noindex: true, body });
+}
+
 export function aboutBody(raw) {
   return raw.replace(/<!--[\s\S]*?-->\s*/g, "");
 }
@@ -855,7 +870,7 @@ function notFoundPage(S) {
   const body = `<section class="view" id="v-404">
   <div class="wrap">
     <div class="bigplate small">${CORNERS}
-      <div class="platehead"><h1>Lost in the fable</h1><span class="no">404</span></div>
+      <div class="platehead"><h1>Page not found</h1><span class="no">404</span></div>
       <p class="lead">That page doesn't exist.</p>
       <div class="row"><a class="btn" href="/">Home</a><a class="btn ghost" href="/episodes/">Library</a></div>
     </div>
@@ -911,6 +926,7 @@ export async function build({ outDir = path.join(__dirname, "dist"), xml, offlin
   await write("/playlists/", playlistsPage(S));
   for (const g of S.genreNames) await write(`/playlists/${slugify(g)}/`, genrePage(S, g));
   for (const n of [1, 4]) await write(`/playlists/season-${n}/`, seasonStub(S, n));
+  for (const [from, to] of Object.entries(MOVED_PLAYLISTS)) await write(`/playlists/${from}/`, movedStub(S, from, to));
   await write("/about/", aboutPage(S, await fs.readFile(path.join(SRC, "about.html"), "utf8")));
   await fs.writeFile(path.join(outDir, "404.html"), notFoundPage(S));
 

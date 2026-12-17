@@ -136,23 +136,40 @@ async function main() {
     const s4 = await p.evaluate(() => { const a = document.getElementById("pl-audio"); return { probe: a.__probe, t: a.currentTime, paused: a.paused, h1: document.querySelector("main h1").textContent }; });
     ok(s3.probe === "same-node" && !s3.paused && s3.t > s2.t && s4.probe === "same-node" && !s4.paused && s4.t > s3.t && /Gojarna/.test(s4.h1),
       "playback continues across back and forward", `back t ${s3.t.toFixed(2)}, forward t ${s4.t.toFixed(2)}`);
-    // external, new-tab and hash-only links are left alone
-    const leave = await p.evaluate(() => {
+    // new-tab clicks and hash-only links are left alone; a plain click is swapped (control).
+    // Real mouse clicks; a swap is counted as a page-script fetch of the target page.
+    {
+      let swapFetches = 0;
+      const onReq = (r) => { if (r.resourceType() === "fetch" && /\/playlists\/$/.test(r.url())) swapFetches++; };
+      p.on("request", onReq);
+      const plant = (id, href) => p.evaluate(([id, href]) => { const a = document.createElement("a"); a.id = id; a.href = href; a.textContent = id; a.style.cssText = "position:fixed;top:60px;left:10px;z-index:9999;background:#fff;padding:8px"; document.body.appendChild(a); }, [id, href]);
       const res = {};
-      const fire = (a, opts) => { const ev = new MouseEvent("click", { bubbles: true, cancelable: true, button: 0, ...opts }); a.addEventListener("click", (e) => e.preventDefault(), { once: true }); a.dispatchEvent(ev); return ev; };
-      // capture whether the app intercepted: it calls preventDefault BEFORE our once-listener only if it handles it, so check via a flag
-      const probe = (href, opts) => { const a = document.createElement("a"); a.href = href; a.textContent = "x"; document.querySelector("main").appendChild(a);
-        let swapped = false; const orig = history.pushState; history.pushState = function () { swapped = true; return orig.apply(this, arguments); };
-        fire(a, opts); history.pushState = orig; a.remove(); return swapped; };
-      res.external = probe("https://example.com/");
-      res.ctrl = probe("/about/", { ctrlKey: true });
-      res.meta = probe("/about/", { metaKey: true });
-      res.hash = probe("#main");
-      res.mp3 = probe("/x.mp3");
-      return res;
-    });
-    await sleep(500);
-    ok(Object.values(leave).every((v) => v === false), "external, modifier-key, hash-only and file links are not swapped", JSON.stringify(leave));
+      for (const [name, opts] of [["ctrl", { modifiers: ["Control"] }], ["shift", { modifiers: ["Shift"] }], ["middle", { button: "middle" }]]) {
+        await plant("tfx-" + name, "/playlists/");
+        const before = swapFetches, path0 = await p.evaluate(() => location.pathname);
+        const popup = p.context().waitForEvent("page", { timeout: 2500 }).catch(() => null);
+        await p.click("#tfx-" + name, opts);
+        const np = await popup; if (np) await np.close();
+        await sleep(400);
+        res[name] = { swapped: swapFetches > before, samePath: (await p.evaluate(() => location.pathname)) === path0 };
+        await p.evaluate((id) => document.getElementById(id)?.remove(), "tfx-" + name);
+      }
+      await p.evaluate(() => { const a = document.createElement("a"); a.id = "tfx-hash"; a.href = "#main"; a.textContent = "hash"; a.style.cssText = "position:fixed;top:60px;left:10px;z-index:9999;background:#fff;padding:8px"; document.body.appendChild(a); document.querySelector("main").id ||= "main"; window.__mainNode = document.querySelector("main"); });
+      const fBefore = swapFetches;
+      await p.click("#tfx-hash"); await sleep(300);
+      await p.goBack(); await sleep(600);
+      res.hash = { sameMain: await p.evaluate(() => document.querySelector("main") === window.__mainNode), noFetch: swapFetches === fBefore };
+      await p.evaluate(() => document.getElementById("tfx-hash")?.remove());
+      await plant("tfx-plain", "/playlists/");
+      const cBefore = swapFetches;
+      await p.click("#tfx-plain"); await sleep(1200);
+      res.control = { swapped: swapFetches > cBefore, path: await p.evaluate(() => location.pathname) };
+      p.off("request", onReq);
+      const leftAlone = ["ctrl", "shift", "middle"].every((k) => !res[k].swapped && res[k].samePath) && res.hash.sameMain && res.hash.noFetch;
+      ok(leftAlone && res.control.swapped && res.control.path === "/playlists/",
+        "new-tab clicks and hash-only links are not swapped; a plain click is (control)", JSON.stringify(res));
+      await p.goBack(); await sleep(800);
+    }
     // fetch failure → plain navigation
     await p.route(BASE + "/about/", (r) => r.fulfill({ status: 500, contentType: "text/plain", body: "server error" }));
     await p.click('header.nav a[href="/about/"]').catch(() => {});
