@@ -229,7 +229,9 @@ test("about: visible text unchanged from src/about.html; the 'Replace this copy'
   const text = (s) => decodeEntities(s.replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
   const html = await read("about/index.html");
   const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
-  assert.equal(text(main), text(src));
+  // Norm's words, untouched; the only other visible text in <main> is the cover plate's caption
+  assert.equal(text(main), text(src) + " Plate I By the fire");
+  assert.equal((main.match(/<img /g) || []).length, 1);
   assert.doesNotMatch(html, /Replace this copy/);
   assert.equal(aboutBody("<!-- x -->\n<p>a</p>"), "<p>a</p>");
 });

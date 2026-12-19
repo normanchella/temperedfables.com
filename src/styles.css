@@ -217,6 +217,12 @@ details.credits summary{cursor:pointer;font:400 16px/1.3 var(--plate);letter-spa
 .prevnext span.t{display:block;font:500 18px/1.15 var(--display);margin-top:2px}
 .prevnext .sw-dot{flex:none;margin-top:3px}
 .epstrip{margin-top:26px}
+/* the campfire fills the space under the strip: a wide crop on the fire, below the wordmark */
+.epart{margin:34px 0 0}
+.epart img{display:block;width:100%;height:auto;aspect-ratio:2.6;object-fit:cover;object-position:50% 72%;filter:sepia(.18) saturate(.85) brightness(.9) contrast(1.02)}
+/* about: prose left, the cover in the right half */
+.aboutgrid{display:grid;grid-template-columns:minmax(0,68ch) minmax(0,1fr);gap:56px;align-items:start}
+.aboutcover{margin:8px 0 0;width:100%;max-width:440px;justify-self:end;position:sticky;top:90px}
 
 /* about */
 .about .prose{max-width:68ch}
@@ -339,6 +345,9 @@ details.credits summary{cursor:pointer;font:400 16px/1.3 var(--plate);letter-spa
   .lrow .date{display:none}
   .lrow .pl{grid-area:pl}
   .epgrid{grid-template-columns:minmax(0,1fr)}
+  .epart{display:none} /* phones: the facts and Play come first, no picture in the way */
+  .aboutgrid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .aboutcover{position:static;justify-self:center;max-width:320px}
   .prevnext{grid-template-columns:minmax(0,1fr)}
   /* the engraving's viewBox shrinks to ~0.55 here: bigger type keeps labels >= 12.5 px, on two lines */
   .engr text{font-size:24px}

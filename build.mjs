@@ -771,7 +771,10 @@ function episodePage(S, e) {
       <div class="platehead"><span class="no">${escapeHtml(e.label)}${e.genres.length ? " · " + escapeHtml(e.genres.join(", ")) : ""}</span><span class="no">Plate ${ROMAN(e.i + 1)} of ${ROMAN(items.length)}</span></div>
       <div class="epgrid">
         <div><h1>${title}</h1>${e.number === 31 ? islands() : ""}
-          <div class="epstrip">${stripSVG(S, { id: "epStrip", stripH: 30, focus: e.slug, minW: 900 })}</div></div>
+          <div class="epstrip">${stripSVG(S, { id: "epStrip", stripH: 30, focus: e.slug, minW: 900 })}</div>
+          <!-- every episode's feed artwork is the show cover (checked 19 Dec 2026: 42 files, one picture), so the local copy serves it once, cached.
+               EP 31 already fills this column with its engraving, so it goes without. -->
+          ${e.number === 31 ? "" : `<figure class="plate epart"><img src="/assets/cover.jpg" alt="" width="600" height="600" loading="lazy"><figcaption class="cap"><span>${escapeHtml(e.label)}</span><span>By the fire</span></figcaption></figure>`}</div>
         <div>
           ${e.logline ? `<p class="eplog">${escapeHtml(e.logline)}</p>` : ""}
           <dl class="facts">
@@ -859,7 +862,13 @@ function aboutPage(S, raw) {
   const body = `<section class="view" id="v-about">
   <div class="wrap">
     <div class="bigplate about">${CORNERS}
+      <div class="aboutgrid">
 ${aboutBody(raw)}
+        <figure class="plate coverplate aboutcover">
+          <img src="/assets/cover.jpg" alt="Tempered Fables cover: a campfire at night with the show's wordmark" width="600" height="600" loading="lazy">
+          <figcaption class="cap"><span>Plate I</span><span>By the fire</span></figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>`;
