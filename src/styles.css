@@ -223,6 +223,11 @@ details.credits summary{cursor:pointer;font:400 16px/1.3 var(--plate);letter-spa
 /* about: prose left, the cover in the right half */
 .aboutgrid{display:grid;grid-template-columns:minmax(0,68ch) minmax(0,1fr);gap:56px;align-items:start}
 .aboutcover{margin:8px 0 0;width:100%;max-width:440px;justify-self:end;position:sticky;top:90px}
+/* below 1024 the 68ch prose leaves the cover a sliver (0 px at 761, Mikoto t_7884d03b): stack it under the text */
+@media (max-width: 1023px){
+  .aboutgrid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .aboutcover{position:static;justify-self:center;max-width:320px}
+}
 
 /* about */
 .about .prose{max-width:68ch}
@@ -346,8 +351,6 @@ details.credits summary{cursor:pointer;font:400 16px/1.3 var(--plate);letter-spa
   .lrow .pl{grid-area:pl}
   .epgrid{grid-template-columns:minmax(0,1fr)}
   .epart{display:none} /* phones: the facts and Play come first, no picture in the way */
-  .aboutgrid{grid-template-columns:minmax(0,1fr);gap:24px}
-  .aboutcover{position:static;justify-self:center;max-width:320px}
   .prevnext{grid-template-columns:minmax(0,1fr)}
   /* the engraving's viewBox shrinks to ~0.55 here: bigger type keeps labels >= 12.5 px, on two lines */
   .engr text{font-size:24px}
