@@ -423,7 +423,7 @@ function footer(S) {
   const L = S.content.links;
   return `<footer class="site-foot">
   <div class="wrap">
-    <p class="foot-sub">Subscribe: <a href="${L.spotify}">Spotify</a> · <a href="${L.rss}">RSS</a> · <a href="${L.buzzsprout}">Buzzsprout</a></p>
+    <p class="foot-sub">Subscribe: <a href="${L.spotify}">Spotify</a> · ${L.apple ? `<a href="${L.apple}">Apple Podcasts</a> · ` : ""}<a href="${L.rss}">RSS</a> · <a href="${L.buzzsprout}">Buzzsprout</a></p>
     <p class="foot-eterna">A <a href="${L.eterna}">Wisteria</a> layer of the Eterna garden · written under the pen name ${escapeHtml(S.content.penName)}</p>
     <p class="foot-ai">Site design and build: AI-assisted</p>
   </div>
